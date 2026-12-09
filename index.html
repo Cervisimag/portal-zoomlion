@@ -60,7 +60,7 @@ const ROWS_A=[['Potencia nominal','power_hp_rated','CV',1],['Potencia máxima','
 ['Elevador trasero','linkage.rear_lift_kg','kg',1],['Elevador delantero','linkage.front_lift_kg','kg',1],['Elevador trasero (daN)','linkage.rear_lift_dan','daN',1],['Elevador delantero (daN)','linkage.front_lift_dan','daN',1],['Categoría enganche','linkage.category'],['TDF trasera','pto.rear_speeds_rpm'],['TDF delantera','pto.front_pto'],
 ['Peso','weight_kg','kg',0],['Distancia entre ejes','wheelbase_mm','mm',0],['Depósito combustible','fuel_l','l',0],['Depósito AdBlue','adblue_l','l',0],['Neumáticos delanteros','tires.front'],['Neumáticos traseros','tires.rear'],['Suspensión de cabina','cab.suspension'],['Aire acondicionado','cab.air_conditioning'],['ISOBUS','cab.isobus'],['Guiado GPS','cab.gps_guidance'],['Fuente','source'],['Notas','notes']];
 const BR_T=['hidromek','case','liebherr','caterpillar','komatsu','kobelco','sany','liugong','volvo','jcb','develon','hyundai','hitachi','kubota','takeuchi','sunward'];
-const BR_A=['fendt','claas','johndeere','newholland','deutzfahr','caseih','masseyferguson','valtra','kubota','same','lovol','lamborghini'];
+const BR_A=['fendt','claas','johndeere','newholland','deutzfahr','caseih','masseyferguson','valtra','kubota','same','lovol','lamborghini','landini','mccormick'];
 const fv=(v,u)=>v===null?'—':/^https?:/.test(v)?`<a href="${esc(v)}" target=_blank>enlace</a>`:esc(v)+(u?' '+u:'');
 const r1=x=>Math.round(x*10)/10;
 // diferencia Zoomlion − competidor, en verde si favorece a Zoomlion
@@ -95,12 +95,16 @@ function makeCmp(root,cfg){
  function render(){
   const z=zref(),cs=rows().map(r=>CT[r.querySelector('.cs').value]).filter(Boolean);
   if(!cs.length){q('.res').innerHTML='<p>Sin datos para esta marca todavía.</p>';return}
-  const zp=pw(z),body=cfg.rows.map(r=>{
+  const zp=pw(z),bodyA=cfg.rows.map(r=>{
    if(r[1]=='POWER'){if(!zp&&!cs.some(c=>pw(c)))return '';
     const cells=cs.map(c=>{const p=zp&&pw(c,zp.t)||pw(c);return p?`${fv(p.v,'kW')} <small>${p.t}</small>${zp?dif(zp.v,p.v,r,p.t!=zp.t):''}`:'—'});
     return `<tr><td>${r[0]}<td>${zp?`${fv(zp.v,'kW')} <small>${zp.t}</small>`:'—'}`+cells.map(x=>`<td>${x}`).join('')}
    const a=val(z,r),bs=cs.map(c=>val(c,r));if(a===null&&bs.every(b=>b===null))return '';
-   return `<tr><td>${r[0]}<td>${fv(a,r[2])}`+bs.map(b=>`<td>${fv(b,r[2])}${dif(a,b,r)}`).join('')}).join('');
+   return `<tr><td>${r[0]}<td>${fv(a,r[2])}`+bs.map(b=>`<td>${fv(b,r[2])}${dif(a,b,r)}`).join('')});
+  // "extra": datos publicados que no tienen fila propia (dimensiones, frenos, cabina…); van antes de Fuente y Notas
+  const ek=[...new Set([z,...cs].flatMap(o=>Object.keys(o.extra||{})))],
+   ex=ek.length?`<tr><td colspan=${cs.length+2}><b>Información adicional</b>`+ek.map(k=>`<tr><td>${esc(k)}<td>${fv(z.extra?.[k]??null)}`+cs.map(c=>`<td>${fv(c.extra?.[k]??null)}`).join('')).join(''):'',
+   iF=cfg.rows.findIndex(r=>r[0]=='Fuente'),cut=iF<0?bodyA.length:iF,body=[...bodyA.slice(0,cut),ex,...bodyA.slice(cut)].join('');
   const keys=['Zoomlion '+z.model,...cs.map(c=>c.brand+' '+c.model)];cur={z,cs,keys};
   const price=`<tr><td>Precio (€, sin IVA)`+keys.map((k,i)=>`<td><input class=pr data-i=${i} type=number min=0 step=any inputmode=decimal placeholder="€" aria-label="Precio ${esc(k)}" value="${P[k]??''}">`).join('');
   const rat=cfg.ratios.map(r=>`<tr class=rt hidden><td>${r[0]}`+keys.map((k,i)=>`<td data-i=${i}>`).join('')).join('');
