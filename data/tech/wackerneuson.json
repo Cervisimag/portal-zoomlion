@@ -1,0 +1,1787 @@
+[
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET08",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1029,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 9.9,
+   "rpm": 2100,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Sum-performance control / 2 gear pumps (brochure)",
+   "pump_flow_lpm": "10.7 + 10.7 (brochure)",
+   "pump_flow_total_lpm": 23,
+   "system_pressure_bar": 170,
+   "aux_flow_lpm": 22
+  },
+  "performance": {
+   "bucket_dig_force_kn": 8.9,
+   "arm_dig_force_kn": 4.5,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 1.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1766,
+   "max_reach_mm": 3028,
+   "max_dump_height_mm": 2012,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 9,
+   "hydraulic_tank_l": 14
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et08/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et08/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_jkdqa3qfe11g7bplt2il78aa55 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator, rubber tracks, standard dozer blade, ROPS bar (fold-down) version. Operating weight 1029-1115 kg (PI sheet/web; brochure 1029-1089); weight_kg = minimum. Flow 23 l/min (PI sheet/web) vs brochure 10.7+10.7 l/min; total stored = PI value. Fuel tank 9 l (PI/web) vs 7 l (brochure). Dig depth 1766 mm (spec table; dimensions drawing 1763 mm). Reach = max reach at ground level 3028 mm (dig radius 3090); dump height 2012 mm. PI text says 11.6 kW in the description but 9.9 kW effective power in the table and brochure. Hydraulic tank 14 l (hydraulic fluid volume 13.8 l). Aux 22 l/min is 'auxiliary hydraulics max discharge' from brochure. Forces: breakout 8.9 kN, ripping/tearout 4.5 kN (stored as arm force; brochure short dipper stick). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ10e",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1236,
+  "engine": {
+   "make": "DANA",
+   "model": "SRA150 electric motor, Li-ion battery 48 V 14 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10.4,
+   "rpm": 2500,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Double gear pump",
+   "pump_flow_lpm": "11.4 + 11.4 (brochure)",
+   "pump_flow_total_lpm": 12.6,
+   "system_pressure_bar": 200,
+   "aux_flow_lpm": 22
+  },
+  "performance": {
+   "bucket_dig_force_kn": 11.7,
+   "arm_dig_force_kn": 5.7,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 3.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1868,
+   "max_reach_mm": 3378,
+   "max_dump_height_mm": 2185,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez10e/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez10e/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_idavbe5add5vhf51v0fira205p (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Battery-electric zero tail. Battery 14 kWh lithium-ion, 48 V class, battery weight 109 kg, on-board charger 6.6 kW, charge 0-100% 2.5-7 h, 20-80% 1.1-3.6 h, runtime up to 5.7 h. Motor nominal power 10.4 kW @ 2500 rpm, 250 A, 48 V (stored as power_kw_rated). Operating weight 1236-1397 kg (PI/web; brochure 1236-1300); weight_kg = minimum. Flow max 12.6 l/min (PI/web) vs brochure 11.4+11.4 l/min. Tearout force 5.7 kN (brochure; web 5.8). Travel speed 3.9 km/h (PI/web; brochure 3.8). Reach = max reach at ground level; dump height from PI dimension table. Hydraulic and fuel capacities not stated. ROPS height shown in drawings; certification not stated. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET16",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1529,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76-XNSV",
+   "displacement_l": 1.116,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 13.8,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "ZRP (as printed in PI sheet; brochure lists gear pump)",
+   "pump_flow_lpm": "33 (35 max)",
+   "pump_flow_total_lpm": 35,
+   "system_pressure_bar": 200,
+   "aux_flow_lpm": 34
+  },
+  "performance": {
+   "bucket_dig_force_kn": 15.3,
+   "arm_dig_force_kn": 7.9,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2413,
+   "max_reach_mm": 3811,
+   "max_dump_height_mm": 2493,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 24,
+   "hydraulic_tank_l": 20
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et16/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et16/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_a61dkqmk217cv080keknmhud0q (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator, canopy, standard undercarriage, long dipper stick for depth/reach/dump (short dipper: 2242 / 3648 / 2371 mm; telescopic undercarriage values 2372 / 3806 / 2518 mm). Operating weight 1529-1842 kg (PI/web; brochure 1529-1720); weight_kg = minimum. Flow 33 l/min, max 35 (PI/web; brochure 34.5). Fuel tank 24 l from brochure; hydraulic tank 20 l from PI/web. Aux 34 l/min = brochure auxiliary max discharge. Forces: breakout 15.3, ripping 7.9 (arm). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ17",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1724,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F",
+   "displacement_l": 1.267,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 13.8,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston displacement pump (LUDV load sensing)",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 39,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 36.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": 18.7,
+   "arm_dig_force_kn": 9.1,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2590,
+   "max_reach_mm": 4002,
+   "max_dump_height_mm": 2550,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 22,
+   "hydraulic_tank_l": 23
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez17/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez17/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1tpv57a3l97i74mm7kfpd7hl6t (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked zero-tail mini excavator, canopy, long dipper stick for reach/dump (PI dimension table: short stick reach 3848, dump 2436). Dig depth 2590 mm from spec table (PI/web/brochure) vs dimension table 2326 (short) / 2486 mm (long). Operating weight 1724-1887 kg (PI/web; brochure 1724-1950); weight_kg = minimum. Flow 39 l/min (PI/web; brochure 39.6). Travel 4.5 km/h (PI/web; brochure 4.8). Slewing pressure 160 bar (PI/web; brochure 150). Fuel tank 22 l from brochure; hydraulic tank 23 l (fluid volume 23.6 l); HVO EN15940 compatible. Cylinder displacement 1267 cm3 from brochure (stroke 84 x bore 80 mm). Brochure describes hydraulics as LUDV. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ17e",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1797,
+  "engine": {
+   "make": "DANA",
+   "model": "SRI150-21T48 synchronous reluctance electric motor, Li-ion battery 48 V 23.4 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 16.5,
+   "rpm": 2200,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 39.6,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 36.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": 20.5,
+   "arm_dig_force_kn": 9.1,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2323,
+   "max_reach_mm": 4001,
+   "max_dump_height_mm": 2553,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez17e/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez17e/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_2trm90uhgh19t296tonoeen94a (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Battery-electric zero tail. Battery 23.4 kWh lithium-ion, 48 V class, battery weight 165 kg, on-board charger 5.8 kW, charge 0-100% 4.7-11 h, 20-80% 2.4-5.7 h, runtime up to 5.8 h. Motor 16.5 kW nominal (brochure/PI) @ 2200 rpm, 430 A, 31 V per PI sheet. Operating weight 1797-2151 kg (PI/web; brochure 1797-2152); weight_kg = minimum. Forces from brochure: breakout 20.5 kN, ripping 9.1 kN; web page states 14.8 / 8.4 kN (conflict, brochure used). Travel 2.6 / 4.5 km/h (PI); brochure 4.8. Dig depth 2323 mm = short dipper stick (2483 long); reach and dump height for long stick (short stick: 3848 / 2439). No fuel tank (battery). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Motor power is nominal; EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET18",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1940,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-NPWN",
+   "displacement_l": 1.266,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.6,
+   "rpm": 2250,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston displacement pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 63,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 45
+  },
+  "performance": {
+   "bucket_dig_force_kn": 18.7,
+   "arm_dig_force_kn": 10.9,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 5.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2570,
+   "max_reach_mm": 4085,
+   "max_dump_height_mm": 2503,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 29.5,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et18/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et18/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_tgd6qc47vt5lr3j1oiuin4j93k (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator with cab (dimension table also lists canopy variants), long dipper stick (std. undercarriage; short stick: depth 2410, reach 3934, dump 2389 mm). Operating weight 1940-2320 kg; weight_kg = minimum. Travel speed 5.0 km/h (PI/web) vs 4.7 km/h (brochure). Brochure engine designation 3TNV80, displacement 1267 cm3 (PI/web 1266). Brochure aux flow 45 l/min; slewing pressure 226 bar (brochure). Hydraulic tank not stated. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET20",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2000,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-NPWN",
+   "displacement_l": 1.266,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.6,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston displacement pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 66,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 45
+  },
+  "performance": {
+   "bucket_dig_force_kn": 22.2,
+   "arm_dig_force_kn": 12.8,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 5.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2703,
+   "max_reach_mm": 4106,
+   "max_dump_height_mm": 2557,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 29.5,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et20/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et20/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_th5eg2er2p1knarndfamaemp6d (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator with cab. Dig depth 2703 mm is long dipper stick; reach (4106 mm at ground level) and dump height (2557 mm) are listed for the short dipper stick only in the PI sheet (long-stick values not published). Operating weight 2000-2340 kg; weight_kg = minimum. Travel speed 5.0 (PI/web) vs 4.7 km/h (brochure). Flow 66 l/min (PI/web; brochure 65.8). Aux 45 l/min (brochure). Hydraulic tank not stated. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET25",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2355,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-NPWN",
+   "displacement_l": 1.266,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.6,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston displacement pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 66,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 45
+  },
+  "performance": {
+   "bucket_dig_force_kn": 22.6,
+   "arm_dig_force_kn": 15.7,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2722,
+   "max_reach_mm": 4190,
+   "max_dump_height_mm": 2829,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 29.5,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et25/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et25/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator with cab. The ET25 PI sheet PDF was empty on the server, so values come from the web technical-data and dimensions tabs plus brochure. Dig depth 2722 mm and dump height 2829 mm for long dipper stick; reach 4190 mm is at ground level for short stick (long-stick reach not published; max digging radius 4495 mm long). Operating weight 2355-2720 kg; weight_kg = minimum. Power 14.6 kW (web) vs brochure 13.8 kW / 18.5 hp (conflict, web used). Travel 4.8 km/h (web) vs 4.7 (brochure). Flow 66 l/min (web; brochure 65.8). Brochure engine displacement 1267 cm3. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ26",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2455,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-NPWN",
+   "displacement_l": 1.266,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.6,
+   "rpm": 2350,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Variable displacement axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 65.8,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 44.9
+  },
+  "performance": {
+   "bucket_dig_force_kn": 22.6,
+   "arm_dig_force_kn": 15.7,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.3,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2803,
+   "max_reach_mm": 4706,
+   "max_dump_height_mm": 2893,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez26/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez26/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_trc2s4ucfl64h7hspcvb4bl90f (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked zero-tail mini excavator, cab/canopy, long dipper stick (short: depth 2603, reach 4508, dump 2764 mm). Operating weight 2455-3358 kg (PI/web; brochure lists 'tba'); weight_kg = minimum. Power 14.6 kW (PI/web) vs 13.4 kW / 18.2 hp (brochure, conflict; PI used). Flow 65.8 l/min and fuel 44 l, aux 44.9 l/min from brochure (PI sheet gives no flow). Brochure displacement 1266 cm3. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ26e",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2440,
+  "engine": {
+   "make": "IPM",
+   "model": "Electric motor, Li-ion battery 96 V 39 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 11.7,
+   "rpm": 2450,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 68.6,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 45
+  },
+  "performance": {
+   "bucket_dig_force_kn": 22.6,
+   "arm_dig_force_kn": 15.7,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2803,
+   "max_reach_mm": 4706,
+   "max_dump_height_mm": 2893,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez26e/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez26e/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_lvm4mallld0k74i43aom9m3d64 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Battery-electric zero tail. Battery 39 kWh lithium-ion, 96 V class, battery weight 299 kg, on-board charger 9.9 kW, charge 0-100% 4.3-18 h, 20-80% 2.1-10.5 h, runtime up to 5.8 h. Motor nominal 11.7 kW @ 2450 rpm, 350 A, 96 V (PI sheet; brochure shows '-'), stored as power_kw_rated. Operating weight 2440-3024 kg (PI/web; brochure 2439.5-3237.1); weight_kg = minimum. Travel 2.8 / 4.9 km/h (PI/web); brochure 4.3. Dig depth 2803 mm spec table (dimension table lists 2603 mm short stick). Reach/dump for long stick. No fuel tank. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET35",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 3553,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV88",
+   "displacement_l": 1.642,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump and 2 gear pumps (PI sheet)",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 120,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 66.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": 35,
+   "arm_dig_force_kn": 21.1,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3497,
+   "max_reach_mm": 5408,
+   "max_dump_height_mm": 3489,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": 61.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et35/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et35/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_a9r2cl6s815g33gapm2ea67d3d (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator with cab, standard dozer blade, long dipper stick (short stick: depth 3245, reach 5158, dump 3337 mm). Stage V engine 18.2 kW shown; a 22.2 kW Stage 3a (EPA3) engine is also listed on the PI sheet but is not the EU Stage V option. Operating weight 3553-4753 kg (PI/web; brochure 3555-4466); weight_kg = minimum. Flow 120 l/min = 42.5 + 42.5 + 23.8 + 11.3 per brochure. Hydraulic fluid volume 61.5 l stored as hydraulic_tank_l (not labelled tank). Brochure engine designation 3TNV88F-EPWN, travel 2.7 / 4.7 km/h, fuel 44 l. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ36",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 3718,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV88",
+   "displacement_l": 1.642,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump and 2 gear pumps (PI sheet)",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 120,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 66.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": 35,
+   "arm_dig_force_kn": 21.1,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3497,
+   "max_reach_mm": 5641,
+   "max_dump_height_mm": 3489,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez36/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez36/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_019acclap524j2mcakm3p1gq1r (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked zero-tail mini excavator with cab, long dipper stick (short stick: depth 3247, reach 5391, dump 3336 mm; note the PI sheet gives a short-stick ground-level reach larger than its max digging radius, reproduced as printed). Stage V engine 18.2 kW shown; a 22.2 kW Stage 3a engine is also listed (non-EU). Operating weight 3718-4945 kg (PI/web; brochure 3720-4636); weight_kg = minimum. Fuel 44 l from brochure. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET42",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 4032,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-E17T",
+   "displacement_l": 1.662,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 32.5,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 90,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": 74
+  },
+  "performance": {
+   "bucket_dig_force_kn": 43.3,
+   "arm_dig_force_kn": 20.8,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3544,
+   "max_reach_mm": 5570,
+   "max_dump_height_mm": 3703,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et42/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/et42/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_928h43sp9l6f7fieptnrpcaa16 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked conventional mini excavator with cab, long dipper stick (short: depth 3344, reach 5376, dump 3573 mm). Breakout 43.3 kN (brochure, footnote: dipper-stick blade bolted on + HighPower bucket) vs 43.8 kN on web page; brochure used. Operating weight 4032-5206 kg (PI/web; brochure 4032-4824); weight_kg = minimum. Fuel 80 l from brochure. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ50",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 4847,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-E17T",
+   "displacement_l": 1.662,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 32.5,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 126,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": 73
+  },
+  "performance": {
+   "bucket_dig_force_kn": 36.8,
+   "arm_dig_force_kn": 23.6,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3667,
+   "max_reach_mm": 5988,
+   "max_dump_height_mm": 3784,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez50/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/mini-excavators-up-to-6-t/ez50/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_06mr5mpbrt1jhe1vn93j90t610 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_74tb3tmh1t15t6o4e751i9jq3s (brochure)",
+  "notes": "Tracked zero-tail mini excavator with cab, long dipper stick (short: depth 3467, reach 5794, dump 3655 mm). Breakout 36.8 kN (brochure, footnote: dipper-stick blade + HighPower bucket); ripping 23.6 kN (brochure) vs 24.8 kN on web (brochure used). Operating weight 4847-5855 kg (PI/web; brochure 4847-5685); weight_kg = minimum. Fuel 80 l from brochure. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET58",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 5052,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-E17T",
+   "displacement_l": 1.662,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 33.5,
+   "rpm": 2100,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": "126 (132 max)",
+   "pump_flow_total_lpm": 132,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": 75
+  },
+  "performance": {
+   "bucket_dig_force_kn": 46,
+   "arm_dig_force_kn": 28,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4017,
+   "max_reach_mm": 6164,
+   "max_dump_height_mm": 3995,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et58/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et58/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_9972ud2qkh2q903iihit183v0c (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1pmfvtb2eh7ujf3upo3tpj3k11 (brochure)",
+  "notes": "Tracked conventional excavator, standard dozer blade, long dipper stick, cab (short: depth 3767, reach 5920, dump 3834 mm; articulated boom option gives 4184 / 6890 / 4916 mm per brochure). Operating weight 5052-6386 kg (PI/web) vs 5052-5890 kg (brochure); weight_kg = minimum. Power 33.5 kW (PI/web) vs 33.4 kW (brochure). Max flow 132 l/min (PI/web; brochure 132.2). Working pressure 245 bar (PI/web) vs 265 bar (brochure). Breakout 46 kN (brochure marks it '**', footnote not resolved); ripping 28 kN. Fuel 80 l (brochure); aux 75 l/min (brochure). Tearout/arm force stored as ripping force. Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET65",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 6078,
+  "engine": {
+   "make": "Perkins",
+   "model": "404J-E22T",
+   "displacement_l": 2.216,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 42,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Variable displacement pump and gear pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 144,
+   "system_pressure_bar": 240,
+   "aux_flow_lpm": 107
+  },
+  "performance": {
+   "bucket_dig_force_kn": 50.7,
+   "arm_dig_force_kn": 30.8,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 5.2,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4184,
+   "max_reach_mm": 6772,
+   "max_dump_height_mm": 4898,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 85,
+   "hydraulic_tank_l": 92
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et65/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et65/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_bhuj2gg8ld1bn6kdgk2f9r107a (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1pmfvtb2eh7ujf3upo3tpj3k11 (brochure)",
+  "notes": "Tracked conventional excavator, cab, dozer blade; depth/reach/dump are for articulated boom with long dipper stick (monobloc boom long stick: depth 4126, reach 6387, dump 4094 mm; short stick monobloc: 3826 / 6097 / 3912). Operating weight 6078-7358 kg (<=7.5 t class so category mini_excavator); weight_kg = minimum. Fuel 85 l (brochure); tank capacity 92 l listed under hydraulics in the PI sheet. Aux 107 l/min (brochure). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "EZ80",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 7918,
+  "engine": {
+   "make": "Perkins",
+   "model": "404J-E22T",
+   "displacement_l": 2.216,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 42,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Axial piston pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 160,
+   "system_pressure_bar": 300,
+   "aux_flow_lpm": 113
+  },
+  "performance": {
+   "bucket_dig_force_kn": 68,
+   "arm_dig_force_kn": 43.7,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4169,
+   "max_reach_mm": 7036,
+   "max_dump_height_mm": 4749,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 85,
+   "hydraulic_tank_l": 92
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/ez80/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/ez80/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_lthjvcl22p2q7a0s9bpivlf629 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1pmfvtb2eh7ujf3upo3tpj3k11 (brochure)",
+  "notes": "Tracked zero-tail excavator, cab, dozer blade, long dipper stick (short: depth 3919, reach 6795, dump 4587 mm). Operating weight 7918-9544 kg; weight_kg = minimum. A 36.4 kW Stage 3a Perkins 404D-22T is also listed (not EU Stage V). Travel 2.8 / 4.4 km/h. Slewing pressure 240 bar. Fuel 85 l (brochure); 92 l tank listed under hydraulics (PI). Aux 113 l/min (brochure). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET90",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 8710,
+  "engine": {
+   "make": "Perkins",
+   "model": "904J-E28T",
+   "displacement_l": 2.799,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.4,
+   "rpm": 2300,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Variable displacement pump",
+   "pump_flow_lpm": "176 (180 max)",
+   "pump_flow_total_lpm": 180,
+   "system_pressure_bar": 300,
+   "aux_flow_lpm": 113
+  },
+  "performance": {
+   "bucket_dig_force_kn": 73.8,
+   "arm_dig_force_kn": 46,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 5.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4679,
+   "max_reach_mm": 7751,
+   "max_dump_height_mm": 5940,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 85,
+   "hydraulic_tank_l": 92
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et90/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et90/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_u26jcgj6d96k7573obsmglj443 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1pmfvtb2eh7ujf3upo3tpj3k11 (brochure)",
+  "notes": "Tracked conventional excavator, cab, dozer blade; depth/reach/dump for articulated boom with long dipper stick (monobloc long stick: 4625 / 7474 / 5272 mm). Operating weight 8710-10506 kg; weight_kg = minimum. Breakout 73.8 kN (brochure) vs 74 kN (web). Flow 176 l/min (PI) / 175 (brochure), max 180. Rated engine speed 2300 rpm (operating speed 2400). Chassis operating pressure 240 bar; work pressure 300 bar. Fuel 85 l (brochure); 92 l tank under hydraulics (PI). Aux 113 l/min (brochure). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "ET145",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 15551,
+  "engine": {
+   "make": "Perkins",
+   "model": "904J-E36TA",
+   "displacement_l": 3.621,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55,
+   "rpm": 2050,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Double variable displacement pump and 2 gear pumps",
+   "pump_flow_lpm": "2 x 118 + 20 + 36 (brochure)",
+   "pump_flow_total_lpm": 305,
+   "system_pressure_bar": 320,
+   "aux_flow_lpm": 121
+  },
+  "performance": {
+   "bucket_dig_force_kn": 91,
+   "arm_dig_force_kn": 69,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 5.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 5442,
+   "max_reach_mm": 8515,
+   "max_dump_height_mm": 5983,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 205,
+   "hydraulic_tank_l": 110
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et145/technical-data/tab ; https://www.wackerneuson.com/cemea/products/excavators/tracked-excavators-6-15-t/et145/dimensions/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_d5edko1pq953b5rno5gl1fpp0t (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_1pmfvtb2eh7ujf3upo3tpj3k11 (brochure)",
+  "notes": "Largest Wacker Neuson crawler excavator sold in Europe (wheeled EW models excluded). Cab, long dipper stick, hybrid track (rubber-steel track: depth 5481, reach 8527, dump 5945 mm; short stick hybrid: 4942 / 8032 / 5659). Operating weight 15551-17275 kg; weight_kg = minimum. Power 55 kW (PI/web) vs 55.4 kW (brochure). Max flow 305 l/min (PI/web) vs 2 x 118 + 20 + 36 = 292 l/min (brochure). Work pressure 320 bar (chassis 240). Fuel 205 l and aux 121 l/min from brochure; 110 l tank under hydraulics (PI). Swing speed not stated (web lists an unlabelled 'Reserve' value in 1/min, not used). ROPS/FOPS and air conditioning not stated on the spec pages (canopy and cab versions offered), so left null. Forces per ISO 6015 in kN. Power is 'Effective power' (ISO standard not specified, stored as power_kw_rated); EGR and aftertreatment not stated."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL20",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2000,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-11",
+   "displacement_l": 1.131,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.4,
+   "rpm": 2800,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "None stated ('-')"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 30.8,
+   "system_pressure_bar": 225,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2011,
+   "bucket_capacity_m3": 0.19,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1220
+  },
+  "capacities": {
+   "fuel_l": 20,
+   "hydraulic_tank_l": 20
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl20/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_5p14sanh8h1ebfapf62f71540j (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Compact articulated wheel loader, standard bucket 0.19 m3, hydraulic quick coupler, 2 speed ranges (0-20 km/h). Tipping load 1220-1440 kg straight (pivoted 980-1210 kg; with pallet fork 900-970 / 720-870). Operating weight 2000-2140 kg. Hinge-pin height at max lift 2693 mm, load-over height 2424 mm. Drive hydraulics pressure 450 bar. 25 PS = 18.4 kW. Axle T80 (T94). Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL20e",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2180,
+  "engine": {
+   "make": null,
+   "model": "Electric traction motor 6.5 kW + work-hydraulics motor 8.5 kW (EN 60034-1); Li-ion battery 48 V 14.1 / 18.7 / 23.4 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 6.5,
+   "rpm": null,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 30,
+   "system_pressure_bar": 225,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 15,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2017,
+   "bucket_capacity_m3": 0.19,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1550
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 20
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl20e/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_vdmk8j9f9l1lfe18p0frco6k4u (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Battery-electric compact wheel loader, standard bucket 0.19 m3, single speed 0-15 km/h. Batteries (all lithium-ion, 48 V class): standard 14.1 kWh (132 kg, 3 kW charger, 4-6 h 0-100%, run time up to 3.3 h); option 18.7 kWh (148 kg, 3-8 h, 5.1 h); option 23.4 kWh (165 kg, 4-10 h, 7.3 h); optional 6 kW charger. Motor: PI sheet labels 6.5 kW 'traction drive' and 8.5 kW 'work hydraulics' (brochure labels them 'Motor hydraulics' 6.5 / 'Motor work hydraulics' 8.5); 6.5 kW stored as power_kw_rated. Operating weight 2180-2230 kg (depends on battery). Tipping load 1550-1620 kg straight (pivoted 1210-1320). Hinge-pin height 2710 mm. No fuel tank. Work hydraulics 30 l/min at 225 bar. Rated operating capacity and breakout force not published (null). Stored power is the motor rating per EN 60034-1."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL250",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 1890,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-17",
+   "displacement_l": 1.663,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.4,
+   "rpm": 2800,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "None stated ('-')"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 44.8,
+   "system_pressure_bar": 185,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1790,
+   "bucket_capacity_m3": 0.21,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1470
+  },
+  "capacities": {
+   "fuel_l": 18,
+   "hydraulic_tank_l": 18
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl250/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_qv44fccssp00v3b44dpg3vn770 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Compact wheel loader (articulated, single 0-20 km/h speed), standard bucket 0.21 m3, drive via four wheel-hub motors, drive pressure 420 bar. Tipping load 1470-1640 kg straight (pivoted 1240-1390). Operating weight 1890-2140 kg. Thrust (pushing) force 2069-2582 daN = 20.7-25.8 kN and lift capacity 1779-2395 daN = 17.8-23.9 kN (daN converted to kN; these are not breakout force). Hinge-pin height 2510 mm. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL25",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2300,
+  "engine": {
+   "make": "Perkins",
+   "model": "403J-17T",
+   "displacement_l": 1.663,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.4,
+   "rpm": 2800,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "None stated ('-')"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 44.8,
+   "system_pressure_bar": 185,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2022,
+   "bucket_capacity_m3": 0.27,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1390
+  },
+  "capacities": {
+   "fuel_l": 45,
+   "hydraulic_tank_l": 27
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl25/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_r4rb58667d78nfu9eevru85l6n (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Compact articulated wheel loader, standard bucket 0.27 m3, 2 speed ranges 0-20 km/h, axle T94, drive pressure 370 bar. Tipping load 1390-1960 kg straight (pivoted 1140-1700). Operating weight 2300-2750 kg. Dump height 2022 mm is for Standard Loading System (low front carriage version: 1720 mm, hinge pin 2540 vs 2871 mm). Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL28",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2810,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80FT (standard); 3TNV86CHT (options 33.3 kW and 40.1 kW)",
+   "displacement_l": 1.267,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.4,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "None for standard engine ('-'); DOC/DPF on the 3TNV86CHT options"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 41.6,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1700,
+   "bucket_capacity_m3": 0.42,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1670
+  },
+  "capacities": {
+   "fuel_l": 50,
+   "hydraulic_tank_l": 30
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl28/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_k460t47mu52nndd82d4aak4541 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Compact articulated wheel loader, standard bucket 0.42 m3, electronically controlled hydrostatic drive, 0-20 km/h (option 0-30 km/h), axle PA940. Three engine options: 18.4 kW / 25 PS (3TNV80FT, 1267 cm3), 33.3 kW / 45.3 PS and 40.1 kW / 54.5 PS (3TNV86CHT, 1568 cm3, DOC/DPF); 18.4 kW engine stored. Work hydraulics 41.6 l/min standard (58.5-84 l/min with larger engines), 210 bar; drive pressure 410 bar (430-500). Tipping load 1670-2510 kg straight per PI sheet/web (brochure 1860-2510); pivoted 1430-2070 (brochure 1560-2070). Operating weight 2810-3250 kg. Hinge-pin height 2560 mm. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL28e",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2840,
+  "engine": {
+   "make": null,
+   "model": "Electric traction motor 33.1 kW + work-hydraulics motor 21.2 kW (ECE R85); Li-ion battery 96 V 14.1 / 18.0 / 28.0 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 33.1,
+   "rpm": null,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 44.8,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 15,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1720,
+   "bucket_capacity_m3": 0.42,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 2030
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 30
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl28e/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_hifrq2h6ml5jf2t5g8u7lnko4u (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Battery-electric compact wheel loader, standard bucket 0.42 m3, speed 0-15 km/h (options 0-20 and 0-25 km/h), axle PA940. Batteries lithium-ion 96 V class: standard 14.1 kWh (153 kg, 3 kW charger, run time up to 2.5 h); option 18.0 kWh (186 kg, 6 kW, 3.2-7.5 h 0-100%, 3.5 h); option 28.0 kWh (244 kg, 6 kW, 5.5-11.5 h, 5.3 h). Traction motor 33.1 kW and work-hydraulics motor 21.2 kW per ECE R85 (stored 33.1 as power_kw_rated). Operating weight 2840-3100 kg. Tipping load 2030-2430 kg straight (pivoted 1700-2040). Hinge-pin height 2580 mm. No fuel tank. Rated operating capacity / breakout not published (null)."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL300e",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 2340,
+  "engine": {
+   "make": null,
+   "model": "Electric traction motor 6.5 kW + work-hydraulics motor 8.5 kW (EN 60034-1); Li-ion battery 48 V 14.1 / 18.7 / 23.4 kWh",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 6.5,
+   "rpm": null,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 36,
+   "system_pressure_bar": 225,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 15,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2022,
+   "bucket_capacity_m3": 0.3,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 1580
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 20
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl300e/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_ac0arn5uql4jlcgs66fjg2e06t (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Battery-electric compact wheel loader, standard bucket 0.30 m3, single speed 0-15 km/h. Batteries lithium-ion 48 V: 14.1 kWh (132 kg, run time up to 3.0 h), 18.7 kWh (148 kg, 4.6 h), 23.4 kWh (165 kg, 6.6 h). Motor ratings per PI sheet: 6.5 kW traction drive, 8.5 kW work hydraulics (EN 60034-1). Operating weight 2340-2610 kg. Tipping load 1580-2270 kg straight (pivoted 1310-1910). Dump height 2022 mm from first dimension column (PI shows two loading-system versions). No fuel tank. Rated operating capacity / breakout not published (null)."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL750",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 3670,
+  "engine": {
+   "make": "Rehlko (Kohler)",
+   "model": "KDI1903TCR",
+   "displacement_l": 1.861,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 42,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 59,
+   "system_pressure_bar": 235,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2230,
+   "bucket_capacity_m3": 0.65,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 2930
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl750/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_37iq4bokpd18d5lu0m3v6epc1v (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Articulated wheel loader, standard bucket 0.65 m3, electronically controlled hydrostatic drive, 0-20 km/h (option 0-30), axle PA1200, drive pressure 500 bar. Work hydraulics 59 l/min (74 with option). Max torque 225 Nm. Tipping load 2930-3490 kg straight (pivoted 2560-3060). Operating weight 3670-4170 kg. Hinge-pin height 3040 mm. 42 kW / 57 PS. Engine make written 'Rehlko' on the spec sheet (formerly Kohler). Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL750p",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 3960,
+  "engine": {
+   "make": "Rehlko (Kohler)",
+   "model": "KDI1903TCR",
+   "displacement_l": 1.861,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 85,
+   "system_pressure_bar": 235,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2240,
+   "bucket_capacity_m3": 0.65,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3220
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl750p/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_5hbq958shl7on9p0ru0gglus5h (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Performance-series articulated wheel loader, standard bucket 0.65 m3, 0-20 km/h (options 30 and 40), axle PA1200, cab standard. Max torque 250 Nm. Tipping load 3220-3640 kg straight (pivoted 2810-3150). Operating weight 3960-4280 kg. Thrust forces: 'thrusting force' 3050-3500 daN, 'thrust force' 3720 daN = 37.2 kN, lift capacity 3320 daN = 33.2 kN (converted; not breakout force). Hinge-pin height 3050 mm. 50 kW / 68 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL950",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4980,
+  "engine": {
+   "make": "Rehlko (Kohler)",
+   "model": "KDI1903TCR",
+   "displacement_l": 1.861,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 42,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 74,
+   "system_pressure_bar": 235,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2450,
+   "bucket_capacity_m3": 0.85,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3570
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl950/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_bbtrui2vd91n5f1d6vffo8111e (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Articulated wheel loader with Z-kinematics, standard bucket 0.85 m3, 0-20 km/h, axle PA1422, drive pressure 500 bar, cab standard. Max torque 225 Nm. Tipping load 3570-3950 kg straight (pivoted 3070-3410). Operating weight 4980-5240 kg. Hinge-pin height 3250 mm. 42 kW / 57 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL950p",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5160,
+  "engine": {
+   "make": "Rehlko (Kohler)",
+   "model": "KDI2504TCR",
+   "displacement_l": 2.482,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.4,
+   "rpm": 2300,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 93,
+   "system_pressure_bar": 235,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2450,
+   "bucket_capacity_m3": 0.85,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3830
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl950p/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_cbht70k3kt1q5d92lr8sil3o2m (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Performance-series articulated wheel loader with Z-kinematics, standard bucket 0.85 m3, 0-20 km/h (options 30 and 40), axle PA1422. Work hydraulics 93 l/min (95-101 with option). Max torque 310 Nm. Tipping load 3830-4460 kg straight (pivoted 3340-3870). Operating weight 5160-5790 kg. Thrusting force 5000-5200 daN, thrust force 5250 daN = 52.5 kN, lift capacity 4275 daN = 42.75 kN (converted; not breakout force). Hinge-pin height 3250 mm. 55.4 kW / 75 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL1150",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5680,
+  "engine": {
+   "make": "Rehlko (Kohler)",
+   "model": "KDI2504TCR",
+   "displacement_l": 2.482,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.4,
+   "rpm": 2300,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 76,
+   "system_pressure_bar": 235,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2545,
+   "bucket_capacity_m3": 1.0,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3730
+  },
+  "capacities": {
+   "fuel_l": 80,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl1150/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_t7hf9imdat31heph2i73sj1353 (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Articulated wheel loader with Z-kinematics, standard bucket 1.0 m3, 0-20 km/h (option 30), axle PA1422. Work hydraulics 76 l/min (91 with option). Max torque 310 Nm. Tipping load 3730-4060 kg straight (pivoted 3150-3500). Operating weight 5680-6100 kg. Hinge-pin height 3425 mm. 55.4 kW / 75 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL60",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 6030,
+  "engine": {
+   "make": "Perkins",
+   "model": "904J-E36TA",
+   "displacement_l": 3.621,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 74.4,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF/SCR"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 100,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2840,
+   "bucket_capacity_m3": 1.0,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3670
+  },
+  "capacities": {
+   "fuel_l": 105,
+   "hydraulic_tank_l": 95
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl60/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_u9ri3t4get3hndf5i7ngjdjs5h (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Articulated wheel loader with Z-kinematics, standard bucket 1.0 m3, 0-20 km/h (options 30/40), axle PA1422, drive pressure 455 bar, cab standard. Work hydraulics 100 l/min (115-150 with option). Urea (AdBlue) tank 19 l. Tipping load 3670 kg straight (pivoted 3030). Operating weight 6030 kg (single value). Hinge-pin height 3690 mm. 74.4 kW / 101.2 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "WL70",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 7230,
+  "engine": {
+   "make": "Perkins",
+   "model": "904J-E36TA",
+   "displacement_l": 3.621,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 100,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DOC/DPF/SCR"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 100,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2880,
+   "bucket_capacity_m3": 1.1,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 4760
+  },
+  "capacities": {
+   "fuel_l": 105,
+   "hydraulic_tank_l": 95
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/wheel-loaders/wl70/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_8h3eef5sqh6t3c79m24gh59q3u (PI sheet) ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_j5pkqh3b9127r5mer7l3mrdo2q (Wheel loaders brochure)",
+  "notes": "Largest Wacker Neuson articulated wheel loader, Z-kinematics, standard bucket 1.1 m3, 0-20 km/h (options 30/40), axle PA1422/2, drive pressure 455 bar, cab standard. Work hydraulics 100 l/min (115-150 with option). Urea tank 19 l. Tipping load 4760 kg straight (pivoted 3930). Operating weight 7230 kg (single value). Hinge-pin height 3690 mm. 100 kW / 136 PS. Rated operating capacity and breakout force are not published (tipping load only, ISO 14397, EN 474-3), so left null. Tipping load = bucket, machine straight, loading frame horizontal, lower end of the published range (range depends on tyres/ballast/options). Operating weight range = options; weight_kg is the lower end. Engine 'drive output' at max rpm (standard not specified, stored as power_kw_rated). Pump type, EGR not stated. Travel speed = standard speed (options listed in notes). Hydraulic flow/pressure = 'work hydraulics discharge volume / working pressure (max.)'. Cab: overhead guard (FSD, fold-down EPS) or cab options; ROPS/FOPS certification and A/C not stated, left null. Dump height = 'Dumping height' (M), at max lift."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "SM50D",
+  "category": "skid_steer",
+  "equivalent_to": [],
+  "weight_kg": 1218,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76",
+   "displacement_l": 1.115,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 15.7,
+   "rpm": 2500,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "LUDV load-sensing / flow-sharing hydraulics",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 60,
+   "system_pressure_bar": 220,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 6.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2658,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 345,
+   "tipping_load_kg": 690
+  },
+  "capacities": {
+   "fuel_l": 24,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/mini-loaders/sm50d/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_637bu6ao2d7rb1njueofnomp3b (PI sheet)",
+  "notes": "Utility wheel loader / mini loader (sold in Wacker Neuson Europe 'Mini Loaders' range, listed as SM50 on the overview page, SM50D on the spec sheet; no SW/ST skid steers are sold in the European range). Wheeled, tyres 18 x 8.5-8 8PR, wheelbase 800 mm, width 1017 mm; stand-on/ride-on layout not stated. Rated operating capacity 345 kg at 50% of tip load (242 kg at 35%, as quoted on the overview page); tip load 690 kg. Power rating max 15.7 kW at 2500 rpm (operating power 15.7 kW), torque 67.4 Nm; emission stage not stated. Flow 60 l/min and auxiliary relief pressure 220 bar taken from the Hydraulic block (the 220 bar is auxiliary relief pressure, stored as system_pressure_bar). Breakout force not published. Dump height at max height 2658 mm, hinge-pin height 1940 mm, dump reach 667 mm. Cab/ROPS not stated. Category skid_steer is an assumption by class (compact wheeled loader)."
+ },
+ {
+  "brand": "Wacker Neuson",
+  "model": "SM100",
+  "category": "compact_track_loader",
+  "equivalent_to": [],
+  "weight_kg": 1497,
+  "engine": {
+   "make": "Yanmar",
+   "model": null,
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": null,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 49,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 8.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1595,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 13.827,
+   "rated_operating_capacity_kg": 647,
+   "tipping_load_kg": 1295
+  },
+  "capacities": {
+   "fuel_l": 64,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.wackerneuson.com/cemea/products/mini-loaders/sm100/technical-data/tab ; https://cdn.mediapool.wackerneusongroup.com/asset/491085414967/document_46anum2moh4un7t8putchg5i6i (PI sheet)",
+  "notes": "Stand-on utility track loader ('Mini Loader' range; no SW/ST skid steers/track loaders are sold in the European range). Rated operating capacity 647 kg at 50% of tip load (453 kg at 35%); tip load 1295 kg. Engine: 'a 18.2 kW Yanmar diesel' per product page text only (model, cylinders, displacement, emission stage not stated). Breakout force: PI/web list tilt 'Breakout force - tilt 13,827 kN' and lift 13,827 N; the kN unit is evidently a typo (13,827 kN is impossible), so 13,827 N = 13.827 kN is stored (interpretation). Flow 49 l/min (page text 49.2 l/min); auxiliary relief 210 bar (stored as system pressure). Rubber tracks 230 mm wide, ground pressure 0.2 bar, hinge-pin height 2176 mm, width 902 mm, dump height 1595 mm (dimension drawing: 1615 mm). Cab/ROPS not stated."
+ }
+]

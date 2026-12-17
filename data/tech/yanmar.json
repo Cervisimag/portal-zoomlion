@@ -1,0 +1,1430 @@
+[
+ {
+  "brand": "Yanmar",
+  "model": "SV08-1C",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1035,
+  "engine": {
+   "make": "Yanmar",
+   "model": "402J-05 IG84555R",
+   "displacement_l": 0.507,
+   "cylinders": null,
+   "power_kw_net": 7.5,
+   "power_kw_gross": 7.7,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double gear pump",
+   "pump_flow_lpm": "2x9.8",
+   "pump_flow_total_lpm": 19.6,
+   "system_pressure_bar": 185,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 10,
+   "arm_dig_force_kn": 5.9,
+   "swing_speed_rpm": 8.4,
+   "travel_speed_kmh": 1.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1460,
+   "max_reach_mm": 2830,
+   "max_dump_height_mm": 1940,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 9.7,
+   "hydraulic_tank_l": 5.7
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv08-1c/",
+  "notes": "Conventional tail, rubber tracks 180 mm, extendable undercarriage 680-840 mm, arm 670 mm. Transport weight 960 kg. Net power 7.5 kW (10.1 HP) / gross 7.7 kW at 2400 rpm. Emission stage not stated on the page (null). ROPS frame fitted as standard (foldable); no cab. Travel 1.8 km/h (single speed). Max torque 31.5 Nm @ 2000 rpm. Blade lowered depth 1570 mm. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV10",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1185,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-WBVB1",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": 9.2,
+   "power_kw_gross": 9.3,
+   "power_kw_rated": null,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double piston pump with variable flow / 1 gear pump",
+   "pump_flow_lpm": "2x11.14 / 6.8",
+   "pump_flow_total_lpm": 29.08,
+   "system_pressure_bar": 190,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 7.6,
+   "arm_dig_force_kn": 5.5,
+   "swing_speed_rpm": 9.1,
+   "travel_speed_kmh": 3.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1760,
+   "max_reach_mm": 3175,
+   "max_dump_height_mm": 1980,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 10.84,
+   "hydraulic_tank_l": 7.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv10/",
+  "notes": "Conventional tail, rubber tracks 180 mm, extendable undercarriage 740-990 mm, arm 905 mm. Transport weight 1060 kg. Travel 1.9/3.7 km/h; traction force 9.39 kN. Gear pump role not stated, so its 6.8 l/min is included in the total (29.08). The features text quotes digging depth up to 1800 mm (blade up) / 1955 mm (blade down) while the spec table gives 1760 / 1915 mm; spec table used. ROPS bar folding/unfolding mentioned (no cab/ROPS-FOPS statement for the base machine). Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO12-2A",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1245,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-WBVB",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": 9.2,
+   "power_kw_gross": 9.3,
+   "power_kw_rated": null,
+   "rpm": 2000,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double piston pump with variable flow",
+   "pump_flow_lpm": "2x11",
+   "pump_flow_total_lpm": 22,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 13.63,
+   "arm_dig_force_kn": 5.68,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1950,
+   "max_reach_mm": 3350,
+   "max_dump_height_mm": 2370,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 12,
+   "hydraulic_tank_l": 7.4
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio12-2a/",
+  "notes": "Zero tail swing, rubber tracks 180 mm, extendable undercarriage 830-1000 mm, arm 830 mm. Transport weight 1170 kg. Travel 2.1/4 km/h. Emission stage not stated on the page (null). Features text quotes break-out 13.9 kN and tear-out 5.8 kN vs spec table 13.63/5.68 kN; spec table used. Noise 88 dBA. ROPS/cab not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO17",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1830,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-XBV",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": 10.1,
+   "power_kw_gross": 10.34,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double piston pump with variable flow / 1 piston pump with variable flow / 1 gear pump for pilot line (ViPPS)",
+   "pump_flow_lpm": "2x17.6 / 13.2 / 11.2",
+   "pump_flow_total_lpm": 48.4,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 16.123,
+   "arm_dig_force_kn": 9.623,
+   "swing_speed_rpm": 9.5,
+   "travel_speed_kmh": 4.3,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2310,
+   "max_reach_mm": 3900,
+   "max_dump_height_mm": 2590,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 20,
+   "hydraulic_tank_l": 16.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio17/",
+  "notes": "Zero tail swing, undercarriage 955-1280 mm, arm 950/1100 mm (page gives lengths 3460/3480 etc. as pairs for arm variants; first value used). Arm force 9.623 kN / 8.627 kN (second value presumably long arm, not labelled). Net/gross power are printed without unit ('10,1 a 2200 tr/min', '10,34') - interpreted as kW; page partly in French. Travel 2.1/4.3 km/h; traction 16.95 kN. Optional canopy protection shield only; cab/ROPS not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO23-6",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2245,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76-PBV1",
+   "displacement_l": 1.11,
+   "cylinders": null,
+   "power_kw_net": 14.3,
+   "power_kw_gross": 14.6,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x21.6 / 20.4 / 10.8",
+   "pump_flow_total_lpm": 63.6,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 17.5,
+   "arm_dig_force_kn": 13.1,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4.2,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2270,
+   "max_reach_mm": 4140,
+   "max_dump_height_mm": 2570,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 27.5,
+   "hydraulic_tank_l": 25
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio23-6/",
+  "notes": "Zero tail swing, canopy or cabin version in one entry; weight_kg = operating weight with canopy (2245 kg; cabin 2405 kg; transport 2170/2330 kg). Undercarriage 1380-1550 mm, arm 950/1150 mm (second values = long arm: depth 2465, reach 4325, dump 2695 mm, arm force 10.6 kN). Travel 2.2/4.2 km/h. FOPS I front protection optional (cabin/canopy); ROPS not stated, emission stage not stated (null). Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO27-7",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2745,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-ZXKBVA",
+   "displacement_l": 1.267,
+   "cylinders": null,
+   "power_kw_net": 17.7,
+   "power_kw_gross": 18.4,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x32.4",
+   "pump_flow_total_lpm": 64.8,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 21.4,
+   "arm_dig_force_kn": 16.5,
+   "swing_speed_rpm": 9.7,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2590,
+   "max_reach_mm": 4595,
+   "max_dump_height_mm": 2770,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 39,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio27-7/ ; press release https://www.yanmar.com/media/news/2026/06/02135603/03.26_Yanmar-CE-EMEA_SV26-7-and-ViO27-7-mini-excavators.pdf",
+  "notes": "Zero tail swing (rear radius 750 mm), cabin (FOPS front protection for cabin), rubber tracks (operating 2745 kg; steel tracks 2845 kg). Short arm 1150 mm; long arm 1400 mm: depth 2835, reach 4835, dump 2930 mm, arm force 13.6 kN. Only 2x32.4 l/min listed (the two gear pumps' flows are not given), so the total covers the two piston pump outputs only; the sibling SV26-7 page lists 2x32.8/21.8/10.9. Net/gross at 2400 rpm in the spec table; engine rpm note: same engine quoted at 2430 rpm on the SV26-7 page. Extended tracks width 1550 mm. Travel 2.5/4.4 km/h; traction 23.5/12.1 kN. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV26-7",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 2735,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV80F-ZXKBVA",
+   "displacement_l": 1.267,
+   "cylinders": null,
+   "power_kw_net": 17.7,
+   "power_kw_gross": 18.4,
+   "power_kw_rated": null,
+   "rpm": 2430,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x32.8 / 21.8 / 10.9",
+   "pump_flow_total_lpm": 98.3,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 21.4,
+   "arm_dig_force_kn": 16.5,
+   "swing_speed_rpm": 9.7,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2590,
+   "max_reach_mm": 4595,
+   "max_dump_height_mm": 2770,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 39,
+   "hydraulic_tank_l": 32
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv26-7/ ; press release https://www.yanmar.com/media/news/2026/06/02135603/03.26_Yanmar-CE-EMEA_SV26-7-and-ViO27-7-mini-excavators.pdf",
+  "notes": "Conventional (short-tail) tail, cabin (FOPS front protection for cabin), rubber tracks (operating 2735 kg; steel tracks 2835 kg; the features text also quotes 2595 kg machine weight for the cabin version vs 2555 kg transport weight in the table). Short arm 1150 mm; long arm 1400 mm: depth 2835, reach 4835, dump 2930 mm, arm force 13.6 kN. Pump total 98.3 includes both gear pumps (roles not stated). Travel 2.5/4.4 km/h; traction 23.5/12.1 kN; rear radius 1165 mm. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO33-7",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 3265,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV88-ESBV2",
+   "displacement_l": 1.642,
+   "cylinders": null,
+   "power_kw_net": 18.5,
+   "power_kw_gross": 18.9,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x37.9 / 26.7 / 10.04",
+   "pump_flow_total_lpm": 112.54,
+   "system_pressure_bar": 206,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 30.7,
+   "arm_dig_force_kn": 18.6,
+   "swing_speed_rpm": 9.4,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2830,
+   "max_reach_mm": 4915,
+   "max_dump_height_mm": 3205,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": 30.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio33-7/",
+  "notes": "Zero tail swing, canopy or cabin in one entry; weight_kg = operating weight with canopy (3265 kg; cabin 3390 kg; transport 3090/3210 kg). Cabin meets ROPS and FOPS level 1 per the page; air conditioning listed under comfort items (standard/optional not stated, null). Short arm 1220 mm; long arm 1470 mm: depth 3075, reach 5165, dump 3375 mm, arm force 16.8 kN. Emission stage not stated (null). Travel 2.9/4.8 km/h; traction 21 kN. Hydraulic pump roles not stated so total includes all three listed flows. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO38-7",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 3585,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV88-ESBV2",
+   "displacement_l": 1.642,
+   "cylinders": null,
+   "power_kw_net": 18.5,
+   "power_kw_gross": 18.9,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x37.9 / 26.7 / 10.04",
+   "pump_flow_total_lpm": 112.54,
+   "system_pressure_bar": 221,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 32.8,
+   "arm_dig_force_kn": 20.8,
+   "swing_speed_rpm": 9.2,
+   "travel_speed_kmh": 4.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3125,
+   "max_reach_mm": 5285,
+   "max_dump_height_mm": 3600,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": 30.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio38-7/",
+  "notes": "Zero tail swing, canopy or cabin in one entry; weight_kg = operating weight with canopy (3585 kg; cabin 3710 kg; transport 3405/3530 kg). Cabin meets ROPS and FOPS level 1 per the page; air conditioning listed under comfort items (standard/optional not stated, null). Short arm 1370 mm; long arm 1620 mm: depth 3375, reach 5525, dump 3775 mm, arm force 18.9 kN. Emission stage not stated (null). Travel 2.6/4.5 km/h; traction 30 kN. Spec values near-identical to SV39-7. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV39-7",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 3670,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV88-ESBV2",
+   "displacement_l": 1.642,
+   "cylinders": null,
+   "power_kw_net": 18.5,
+   "power_kw_gross": 18.9,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double outlet gear pump / 1 pilot gear pump (as printed)",
+   "pump_flow_lpm": "2x37.9 / 26.7 / 10.04",
+   "pump_flow_total_lpm": 112.54,
+   "system_pressure_bar": 221,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 32.8,
+   "arm_dig_force_kn": 20.8,
+   "swing_speed_rpm": 9.2,
+   "travel_speed_kmh": 4.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3125,
+   "max_reach_mm": 5130,
+   "max_dump_height_mm": 3600,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 44,
+   "hydraulic_tank_l": 30.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv39-7/",
+  "notes": "Conventional tail, canopy or cabin in one entry; weight_kg = operating weight with canopy (3670 kg; cabin 3790 kg; transport 3490/3610 kg). Cabin meets ROPS and FOPS per the page. Short arm 1370 mm; long arm 1620 mm: depth 3375, reach 5370, dump 3775 mm, arm force 18.9 kN. The table prints overall height 5155 mm (obvious typo, not used). Pump type text printed as 'double outlet gear pump / pilot gear pump' while flows (3 values) and the sibling ViO38-7 indicate a piston pump; both left as published. Travel 2.6/4.5 km/h; traction 37 kN. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO50-6B",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 4875,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV88C-PBV",
+   "displacement_l": 2.189,
+   "cylinders": null,
+   "power_kw_net": 27.5,
+   "power_kw_gross": 28.3,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": true,
+   "aftertreatment": "DPF (cooled EGR)"
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x42.5 / 37 / 10.8",
+   "pump_flow_total_lpm": 122,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 36.5,
+   "arm_dig_force_kn": 22.7,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4.6,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3360,
+   "max_reach_mm": 5700,
+   "max_dump_height_mm": 3870,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 66,
+   "hydraulic_tank_l": 38
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio50-6b/",
+  "notes": "Zero tail swing, cabin. Operating weight 4875 kg as published, but the same table lists transport weight 5005 kg (higher than operating weight; apparent inconsistency on the page, operating weight used). Long arm 1700 mm: depth 3610, reach 5920, dump 4000 mm, arm force 21.0 kN. FOPS 1 listed (options list); ROPS not stated; air conditioning listed under comfort items (standard/optional not stated). Engine page text: Stage V with DPF and cooled EGR. Travel 2.4/4.6 km/h; traction 42.7 kN. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO57-6B",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 5485,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV86CT-PBV",
+   "displacement_l": 2.091,
+   "cylinders": null,
+   "power_kw_net": 33.5,
+   "power_kw_gross": 34.5,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": true,
+   "aftertreatment": "DPF (cooled EGR)"
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x45.8 / 37 / 10.8",
+   "pump_flow_total_lpm": 128.6,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 41.9,
+   "arm_dig_force_kn": 24.4,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3710,
+   "max_reach_mm": 6100,
+   "max_dump_height_mm": 4240,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 66,
+   "hydraulic_tank_l": 38
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/vio57-6b/",
+  "notes": "Zero tail swing, cabin. Transport weight 5410 kg. Long arm 1940 mm: depth 4000, reach 6370, dump 4420 mm, arm force 22.2 kN. FOPS 1 listed; ROPS not stated; air conditioning listed under comfort items (standard/optional not stated). Engine page text: Stage V with DPF and cooled EGR. Travel 2.2/4.4 km/h; traction 55.8 kN. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV60-6B",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 5655,
+  "engine": {
+   "make": "Yanmar",
+   "model": "EU Stage V engine with DPF (model code not stated on page)",
+   "displacement_l": 2.091,
+   "cylinders": null,
+   "power_kw_net": 33.5,
+   "power_kw_gross": 34.5,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": "DPF"
+  },
+  "hydraulics": {
+   "pump_type": "1 double piston pump with variable flow / 1 gear pump / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x45.8 / 37 / 10.8",
+   "pump_flow_total_lpm": 128.6,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 41.9,
+   "arm_dig_force_kn": 24.8,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3650,
+   "max_reach_mm": 6135,
+   "max_dump_height_mm": 4280,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 100,
+   "hydraulic_tank_l": 38
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv60-6b/",
+  "notes": "Conventional tail, cabin. Transport weight 5580 kg. Long arm 1940 mm: depth 3945, reach 6410, dump 4460 mm, arm force 27.3 kN as printed (higher than short arm; as published). The page's engine type line gives no model code (printed: 'Engine EU Stage V with Diesel Particulate Filter (DPF)'); displacement 2.091 l and power equal those of ViO57-6B. FOPS 2 protection (front + top guard) listed; air conditioning listed under comfort items (standard/optional not stated). Travel 2.2/4.7 km/h. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV17VT",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1700,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-PBVA",
+   "displacement_l": 0.854,
+   "cylinders": null,
+   "power_kw_net": 11.3,
+   "power_kw_gross": 11.5,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x19.2 / 14.4 / 8.6",
+   "pump_flow_total_lpm": 61.4,
+   "system_pressure_bar": 210,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 16,
+   "arm_dig_force_kn": 9.9,
+   "swing_speed_rpm": 9.1,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2470,
+   "max_reach_mm": 3910,
+   "max_dump_height_mm": 2560,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 27,
+   "hydraulic_tank_l": 19.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv17vt/",
+  "notes": "Variable-track (VT, 980-1320 mm) conventional-tail, canopy or cabin in one entry; weight_kg = operating weight with canopy (1700 kg; cabin 1790 kg; transport 1570/1660 kg). Short arm 1100 mm; long arm 1250 mm: depth 2620, reach 4055, dump 2675 mm, arm force 8.9 kN. Emission stage not stated (null). Travel 2.4/4.8 km/h; traction 12.8/8.1 kN. Optional polycarbonate shield for canopy; no ROPS/FOPS statement. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV20VT",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1880,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76-QBVA",
+   "displacement_l": 1.116,
+   "cylinders": null,
+   "power_kw_net": 13.1,
+   "power_kw_gross": 13.5,
+   "power_kw_rated": null,
+   "rpm": 2100,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 double variable displacement piston pump / 1 gear pump / 1 gear pump",
+   "pump_flow_lpm": "2x17.85 / 16.8 / 9.45",
+   "pump_flow_total_lpm": 61.95,
+   "system_pressure_bar": 220,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 16.7,
+   "arm_dig_force_kn": 11.4,
+   "swing_speed_rpm": 10,
+   "travel_speed_kmh": 4.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2420,
+   "max_reach_mm": 3910,
+   "max_dump_height_mm": 2605,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 27,
+   "hydraulic_tank_l": 19.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv20vt/",
+  "notes": "Variable-track (VT, 980-1320 mm) conventional-tail, canopy or cabin in one entry; weight_kg = operating weight with canopy (1880 kg; cabin 1970 kg; transport 1750/1840 kg). Short arm 960 mm; long arm 1250 mm: depth 2710, reach 4185, dump 2815 mm, arm force 9.3 kN. Travel 2.4/4.4 km/h. No ROPS/FOPS statement. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV17e",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1955,
+  "engine": {
+   "make": null,
+   "model": "Electric motor (hydraulic pump drive), Li-ion NMC battery 48 V, 18.3 kWh usable",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 12.3,
+   "rpm": null,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Load-sensing pump with flow sharing",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 43.2,
+   "system_pressure_bar": 224,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 16,
+   "arm_dig_force_kn": 9.9,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 2.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2470,
+   "max_reach_mm": 3910,
+   "max_dump_height_mm": 2560,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/mini_excavator/sv17e/",
+  "notes": "Battery-electric, same body/dimensions as SV17VT (canopy or cabin; operating weight 1955 kg and transport 1865 kg as printed, canopy/cabin not specified). Electric motor: 12.3 kW rated, 18.7 kW peak (pump drive); power_kw_rated = 12.3 with no standard stated. Max flow 43.2 l/min at 224 bar (single figure, no per-pump split). Travel 2.2/2.4 km/h; traction 12.8/8.1 kN. Short arm 1100 mm; long arm 1250 mm: arm force 8.9 kN, depth 2620, reach 4055, dump 2675 mm. Swing speed, tank volumes not published. Optional canopy shield; ROPS/FOPS not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "ViO80-1",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 8065,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98C-WBV",
+   "displacement_l": 3.318,
+   "cylinders": null,
+   "power_kw_net": 39.3,
+   "power_kw_gross": 41.5,
+   "power_kw_rated": null,
+   "rpm": 1900,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x70.3 / 53.2 / 19",
+   "pump_flow_total_lpm": 193.8,
+   "system_pressure_bar": 255,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 63.5,
+   "arm_dig_force_kn": 40.8,
+   "swing_speed_rpm": 9,
+   "travel_speed_kmh": 4.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4130,
+   "max_reach_mm": 6960,
+   "max_dump_height_mm": 4700,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 115,
+   "hydraulic_tank_l": 60
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/midi_excavator/vio80-1/",
+  "notes": "Midi zero tail swing, cabin, rubber tracks. Transport weight 7990 kg. Arm 1650 mm; long arm 2000 mm: depth 4500, reach 7290, dump 4950 mm, arm force 35.9 kN. Net 39.3 kW (53.5 HP) / gross 41.5 kW at 1900 rpm. Emission stage not stated (null). FOPS 2 protection (front + top guard) listed; ROPS and air conditioning not stated. Travel 2.5/4.5 km/h (2.3/4.1 with steel tracks). Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV86-7",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 8675,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98CT-VBV2",
+   "displacement_l": 3.318,
+   "cylinders": null,
+   "power_kw_net": 48.0,
+   "power_kw_gross": 50.0,
+   "power_kw_rated": null,
+   "rpm": 1800,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x118.1 / 18",
+   "pump_flow_total_lpm": 236.2,
+   "system_pressure_bar": 275,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 61.3,
+   "arm_dig_force_kn": 39.6,
+   "swing_speed_rpm": 9.0,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4100,
+   "max_reach_mm": 6960,
+   "max_dump_height_mm": 4720,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 115,
+   "hydraulic_tank_l": 60
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": true
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/midi_excavator/sv86-7/",
+  "notes": "Midi conventional tail, cabin with standard automatic air conditioning, rubber tracks (operating 8675 kg; steel tracks 8695 kg; transport 8600/8620 kg). Arm 1650 mm; long arm 2000 mm: depth 4450, reach 7280, dump 4920 mm, arm force 35.9 kN. Emission stage not stated (null). Travel 2.5/4.8 km/h; traction 62 kN. ROPS/FOPS not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV86-7 2PB",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 8985,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98CT-VBV2",
+   "displacement_l": 3.318,
+   "cylinders": null,
+   "power_kw_net": 48.0,
+   "power_kw_gross": 50.0,
+   "power_kw_rated": null,
+   "rpm": 1800,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "1 piston pump with variable flow / 1 piston pump with variable flow / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x118.1 / 18",
+   "pump_flow_total_lpm": 236.2,
+   "system_pressure_bar": 245,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 61.3,
+   "arm_dig_force_kn": 39.6,
+   "swing_speed_rpm": 9.0,
+   "travel_speed_kmh": 4.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4120,
+   "max_reach_mm": 7440,
+   "max_dump_height_mm": 5770,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 115,
+   "hydraulic_tank_l": 60
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": true
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/midi_excavator/sv86-7-2pb/",
+  "notes": "Midi 2-piece boom (2PB) variant of SV86-7, single arm 1650 mm, cabin with automatic air conditioning, rubber tracks (operating 8985 kg; steel tracks 9005 kg; transport 8910/8930 kg). Emission stage not stated (null). Travel 2.5/4.8 km/h; traction 62 kN. Different from SV86-7: pressure 245 bar vs 275 bar, 2-piece boom reach/dump values. ROPS/FOPS not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV100-7",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 9705,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98CT-VBV2",
+   "displacement_l": 3.318,
+   "cylinders": 4,
+   "power_kw_net": 51.0,
+   "power_kw_gross": 53.7,
+   "power_kw_rated": null,
+   "rpm": 2100,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x137.8 / 21",
+   "pump_flow_total_lpm": 275.6,
+   "system_pressure_bar": 275,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 68.4,
+   "arm_dig_force_kn": 45.9,
+   "swing_speed_rpm": 9.0,
+   "travel_speed_kmh": 4.3,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4290,
+   "max_reach_mm": 7190,
+   "max_dump_height_mm": 5140,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 115,
+   "hydraulic_tank_l": 60
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": true
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/midi_excavator/sv100-7/",
+  "notes": "Midi conventional tail, cabin with standard automatic air conditioning, rubber tracks (operating 9705 kg; steel tracks 9815 kg; transport 9630/9740 kg). Arm 1950 mm; long arm 2300 mm: depth 4680, reach 7520, dump 5380 mm, arm force 42.2 kN. Page text: Stage V compliant 4TNV98CT, four-cylinder, 283 Nm at 1365 rpm. Travel 2.1/4.3 km/h; traction 75.5 kN. ROPS/FOPS not stated. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "SV100-7 2PB",
+  "category": "excavator",
+  "equivalent_to": [],
+  "weight_kg": 10335,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98CT-VBV2",
+   "displacement_l": 3.318,
+   "cylinders": null,
+   "power_kw_net": 51.0,
+   "power_kw_gross": 53.7,
+   "power_kw_rated": null,
+   "rpm": 2100,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "2 double piston pump with variable flow / 1 gear pump for pilot line",
+   "pump_flow_lpm": "2x137.8 / 21",
+   "pump_flow_total_lpm": 275.6,
+   "system_pressure_bar": 275,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 68.4,
+   "arm_dig_force_kn": 45.9,
+   "swing_speed_rpm": 9.0,
+   "travel_speed_kmh": 4.3,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4330,
+   "max_reach_mm": 7590,
+   "max_dump_height_mm": 6240,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 115,
+   "hydraulic_tank_l": 60
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/midi_excavator/sv100-7-2pb/",
+  "notes": "Midi 2-piece boom (2PB) variant of SV100-7, arm 1950 mm, cabin (the page text only says 'meticulously designed cab'; air conditioning not stated on this page, null), rubber tracks (operating 10335 kg; steel tracks 10445 kg; transport 10260/10370 kg). Arm force printed '45.9 / 42.2 kN (short/long arm)' although only one arm length is listed. Emission stage not stated on this page (null; sibling SV100-7 states Stage V, same engine code). Travel 2.1/4.3 km/h; traction 75.5 kN. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable (the download PDFs are served from a bot-protected link list). Pump flows as published; pump_flow_total_lpm is the arithmetic sum of the flows listed excluding any pump explicitly labelled pilot. Digging depth is with blade lifted, reach is 'max. digging reach' (not on ground), dump height with standard arm; where the page gives short/long arm values the main field is the short (standard) arm and the long-arm value is in these notes. Travel speed and swing speed: highest value stated. Bucket capacity, gradeability and aux flow not published (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V7",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4250,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV86CT",
+   "displacement_l": 2.091,
+   "cylinders": null,
+   "power_kw_net": 35.5,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "63",
+   "pump_flow_total_lpm": 63,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 100,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2497,
+   "bucket_capacity_m3": 0.7,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3000
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v7/",
+  "notes": "Operating weight 4250 kg; bucket 0.70-1.20 m3; tyres 340/80-18; max torque 177 Nm @ 1560 rpm; net power 35.5 kW (48 HP) (rpm and standard not stated); page states 'EU Stage V, EPA Tier IV'. Overall 5238 x 1850 x 2499 mm. Tilt-back 57 deg, dump angle 46 deg, articulation 40 deg. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V7HW",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4450,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV86CT",
+   "displacement_l": 2.091,
+   "cylinders": null,
+   "power_kw_net": 35.5,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "63",
+   "pump_flow_total_lpm": 63,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 100,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2497,
+   "bucket_capacity_m3": 0.7,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3250
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v7hw/",
+  "notes": "High-weight version of V7 (operating weight 4450 kg, tipping load straight 3250 kg vs 3000 kg); bucket 0.70-1.20 m3; same engine/hydraulics/dimensions as V7; tyres 340/80-18. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V8e",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4500,
+  "engine": {
+   "make": null,
+   "model": "Electric drive motor, LFP battery 48 V, 39.9 kWh usable",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 22,
+   "rpm": null,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "63",
+   "pump_flow_total_lpm": 63,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 100,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2497,
+   "bucket_capacity_m3": 0.8,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 2950
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v8e/",
+  "notes": "Battery-electric. Drivetrain 22 kW rated / 30 kW peak (power_kw_rated = 22, no standard stated); hydraulic drive 13 kW rated / 33 kW peak. Bucket 0.8-1.2 m3; tipping load 'up to 2950 kg' in the spec block and 2950-3250 kg in the header (lowest value stored); payload on forks up to 1800 kg; hinge pin height 3.16 m; dump height 2.49 m (table 2497 mm); fork loading height 3.02 m. Hydraulics max. 63 l/min, 250 bar. Tyres 340/80-18. Same overall dimensions as V7. Four work modes (Bucket, Fork, Eco, Power). Operating weight 4500 kg. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V80",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4900,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98C",
+   "displacement_l": 3.318,
+   "cylinders": 4,
+   "power_kw_net": 46.2,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": true,
+   "aftertreatment": "DPF (cooled EGR)"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "65",
+   "pump_flow_total_lpm": 65,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 100,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2550,
+   "bucket_capacity_m3": 0.8,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3770
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 55
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v80/",
+  "notes": "Operating weight 4900 kg; bucket 0.80-1.20 m3; engine 4TNV98C four-cylinder turbo diesel 46.2 kW (63 HP) at 2200 rpm net, 241 Nm at 1430 rpm; page says 'EU Stage V-ready' with cooled EGR and DPF as standard; cabin ROPS/FOPS-approved. Tyres 405/70 R18. Overall 5060 x 1850 x 2640 mm; articulation 40 deg. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V70S",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5400,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98C",
+   "displacement_l": 3.318,
+   "cylinders": 4,
+   "power_kw_net": 46.2,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "65",
+   "pump_flow_total_lpm": 65,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 70,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2600,
+   "bucket_capacity_m3": 0.7,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3950
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 55
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v70s/",
+  "notes": "Operating weight 5400 kg; bucket 0.70-1.00 m3; engine 4TNV98C four-cylinder turbo diesel 46.2 kW (63 HP) at 2200 rpm net, 241 Nm; page says 'EU Stage V-ready' (EGR/DPF not explicitly stated on this page, null); cabin ROPS/FOPS-approved. Tyres 12.5-20 MPT. Articulation 80 deg as printed (other V models 40 deg; possibly a page typo). Overall 5090 x 1850 x 2660 mm. 3 control circuits. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V100",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5800,
+  "engine": {
+   "make": "Yanmar",
+   "model": "4TNV98CT",
+   "displacement_l": 3.318,
+   "cylinders": 4,
+   "power_kw_net": 53.7,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": true,
+   "aftertreatment": "DPF (cooled EGR)"
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "76",
+   "pump_flow_total_lpm": 76,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 140,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2635,
+   "bucket_capacity_m3": 1.0,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 4370
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 88
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v100/",
+  "notes": "Operating weight 5800 kg; bucket 1.00-1.50 m3; engine 4TNV98CT four-cylinder turbo diesel with cooled EGR and DPF, 53.7 kW (73 HP) net (rpm not stated), 308 Nm at 1365 rpm, Stage V compliant; cabin ROPS/FOPS-approved. Tyres 405/70 R20. Overall 5320 x 2220 x 2765 mm. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ },
+ {
+  "brand": "Yanmar",
+  "model": "V120",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 7000,
+  "engine": {
+   "make": "Deutz",
+   "model": "TCD 3.6 L4",
+   "displacement_l": 3.6,
+   "cylinders": null,
+   "power_kw_net": 74.4,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2000,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "78",
+   "pump_flow_total_lpm": 78,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 70,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2680,
+   "bucket_capacity_m3": 1.2,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 5000
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 93
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.yanmar.com/eu/construction/products/wheel_loader/v120/",
+  "notes": "Operating weight 7000 kg; bucket 1.20-1.80 m3; Deutz TCD 3.6 L4 diesel 74.4 kW (101 HP) net at 2000 rpm, 300 Nm at 1600 rpm; emission stage not stated on the page (null); cabin ROPS/FOPS-approved. Tyres 405/70 R20. Overall 5480 x 2100 x 2780 mm. Official Yanmar Compact Equipment EMEA web product page (EU site); no brochure PDF reachable. Articulated compact wheel loader. Bucket capacity is published as a range (smallest value stored in the field, range in these notes) and tipping load as 'Tipping Load Straight' (articulation straight) for the standard configuration; tyres as stated. Dumping height is 'without teeth', digging depth is the loader's ground-penetration figure; dumping reach (not max reach) not stored. Breakout force, rated operating capacity, tank (fuel) and aux flow are not published (null); 'max. flow rate' of the working hydraulics stored as pump flow. Cab: ROPS/FOPS stated only where noted; air conditioning appears only in the options list (null)."
+ }
+]
