@@ -1,0 +1,2648 @@
+[
+ {
+  "brand": "Bobcat",
+  "model": "E08",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1138,
+  "engine": {
+   "make": "Kubota",
+   "model": "D722-E4B-BCZ-6",
+   "displacement_l": 0.72,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 7.5,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Double gear pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 185,
+   "aux_flow_lpm": 20
+  },
+  "performance": {
+   "bucket_dig_force_kn": 8.294,
+   "arm_dig_force_kn": 5.55,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 2.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1820,
+   "max_reach_mm": 3093,
+   "max_dump_height_mm": 1818,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 16,
+   "hydraulic_tank_l": 2.6
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/0-1t-mini-excavators/e08",
+  "notes": "Web page only (no brochure linked). Rubber tracks 180 mm, 710 mm dozer blade (1000 mm extended), standard 810 mm arm, canopy (two-post TOPS canopy to ISO 12117, closed cab optional; no ROPS/FOPS stated, hence rops_fops null). Power is 'Maximum power at rated speed (ISO 14396)' 7.5 kW @ 2000 rpm; net/gross not stated. Pump capacity shown as 10 l/min but the sibling E10z brochure states 20 l/min for the same pump type, so pump flow left null. System relief 185 bar and aux flow 20 (l/min) are bare numbers on the web table (unit not displayed). Forces from ISO 6015 rows in N converted to kN (bucket 8294 N, arm/dipperstick 5550 N). Travel speed shown as a single 2.1 km/h (range not specified). Reach is 'maximum reach at ground level' (3093 mm; 3145 mm max reach of working equipment). Dump height 1818 mm from Dimensions table (the Working range table repeats 1898.8 mm, equal to max height with dipperstick retracted). Gradeability unit not shown: null. Swing speed not published on the page."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E10e",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1201,
+  "engine": {
+   "make": "Schabmueller",
+   "model": "Electric AM (TSA200), Li-Ion battery 51.8 V, 11.52 kWh (2 x 5.76)",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 7.5,
+   "rpm": 3000,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Triple gear pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 25,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 20
+  },
+  "performance": {
+   "bucket_dig_force_kn": 8.294,
+   "arm_dig_force_kn": 5.55,
+   "swing_speed_rpm": 10.2,
+   "travel_speed_kmh": 2.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1820,
+   "max_reach_mm": 3093,
+   "max_dump_height_mm": 1818,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 2.6
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/0-1t-mini-excavators/e10e ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831982/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E10e-E19e.pdf",
+  "notes": "Battery-electric. Operating weight with bucket and canopy 1201 kg (ISO 6016). Motor maximum power 7.5 kW @ 3000 rpm, 30 Nm @ 2400 rpm (net/gross not stated, stored as power_kw_rated). Total hydraulic capacity 25 l/min. Aux (AUX1) flow 20 l/min, aux relief 190 bar 'system pressure' per brochure; web also lists dipperstick port relief 225 bar and bare numbers (3000/19000, probably kPa) for other circuits, so system pressure left null. Rubber tracks 180 mm, 710-1100 mm blade, 810 mm arm. Forces from N to kN. Reach = max reach at ground level; dump height from Dimensions/brochure 1818 mm. Travel 1.8 low / 2.9 high km/h. Hydraulic system total 9.4 l. TOPS canopy (ISO 12117) stated; ROPS/FOPS not stated. Fuel tank n/a (battery)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E10z",
+  "category": "mini_excavator",
+  "equivalent_to": [],
+  "weight_kg": 1176,
+  "engine": {
+   "make": "Kubota",
+   "model": "D722-E4B (D722-E4B-BCZ-6)",
+   "displacement_l": 0.72,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 7.5,
+   "rpm": 2000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Double gear pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 190,
+   "aux_flow_lpm": 20
+  },
+  "performance": {
+   "bucket_dig_force_kn": 8.294,
+   "arm_dig_force_kn": 5.55,
+   "swing_speed_rpm": 9,
+   "travel_speed_kmh": 3.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 1820,
+   "max_reach_mm": 3093,
+   "max_dump_height_mm": 1818,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 16,
+   "hydraulic_tank_l": 2.6
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/0-1t-mini-excavators/e10z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831921/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E10z.pdf",
+  "notes": "Zero-tail-swing. Operating weight with TOPS canopy and bucket 1176 kg (ISO 6016). Power 'maximum power @ 2000 rpm (ISO 14396)' 7.5 kW, 40.1 Nm; net/gross not stated. Pump capacity CONFLICT: web page 10 l/min vs brochure 20 l/min, so pump flow left null. Pressure 190 bar = brochure 'auxiliary relief' (web labels the same 190 as 'System Relief'). Aux flow 20 l/min. Rubber tracks 180 mm, blade 710-1100 mm, 810 mm arm. Forces N to kN. Travel 2.1 low / 3.1 high km/h. Reach at ground level 3093 mm; dump height 1818 mm (Dimensions/brochure). Ground pressure differs between web (28.8 kPa) and brochure (29.7 kPa), not used. TOPS canopy (ISO 12117), ROPS/FOPS not stated."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E16",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE18GU"
+  ],
+  "weight_kg": 1612,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-SBC1",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10.1,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump",
+   "pump_flow_lpm": "44 @ 2200 rpm",
+   "pump_flow_total_lpm": 44,
+   "system_pressure_bar": 230,
+   "aux_flow_lpm": 30
+  },
+  "performance": {
+   "bucket_dig_force_kn": 14.55,
+   "arm_dig_force_kn": 11.92,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": 4.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2230,
+   "max_reach_mm": 3894,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 21.2,
+   "hydraulic_tank_l": 14.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/1-2t-mini-excavators/e16 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768832022/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E16-R2-E17z-R2-E19-R2-E20z-R2.pdf",
+  "notes": "R2-Series, conventional tail swing. Operating weight with canopy and bucket (ISO 6016) 1612 kg (cab adds 99 kg). Rubber tracks 230 mm, 980-1360 mm blade, 1090 mm arm. Power 10.1 kW @ 2200 rpm per ISO 14396, 49.8 Nm; net/gross not stated. System relief 230 bar is a bare number on the web table (unit not displayed). Aux (AUX1) 30 l/min, aux relief 180 bar. Forces N to kN. Travel 2 low / 4 high km/h. Slew rate 9.3 rpm (brochure shows merged cell for E16/E17z). Reach = ground level (3894 mm; 3948 mm max reach of working equipment). Dump height left null: web shows 2483 mm in Working range but 'yes' in Dimensions and the sibling E17z Dimensions give 2391 mm. Cab: TOPS/ROPS/FOPS canopy standard (page text); optional heated cab (not AC)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E17z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE18GU"
+  ],
+  "weight_kg": 1712,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-SBC1",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10.1,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump",
+   "pump_flow_lpm": "44 @ 2200 rpm",
+   "pump_flow_total_lpm": 44,
+   "system_pressure_bar": 230,
+   "aux_flow_lpm": 30
+  },
+  "performance": {
+   "bucket_dig_force_kn": 14.55,
+   "arm_dig_force_kn": 11.92,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": 4.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2230,
+   "max_reach_mm": 3944,
+   "max_dump_height_mm": 2391,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 21.2,
+   "hydraulic_tank_l": 14.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/1-2t-mini-excavators/e17z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768832022/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E16-R2-E17z-R2-E19-R2-E20z-R2.pdf",
+  "notes": "R2-Series, zero tail swing. Operating weight with canopy and bucket (ISO 6016) 1712 kg (cab adds 82.5 kg per web). Rubber tracks 230 mm, 980-1360 mm blade, 1090 mm arm. Power 10.1 kW @ 2200 rpm ISO 14396, 49.8 Nm; net/gross not stated. System relief 230 bar bare number (unit not displayed). Aux (AUX1) 30 l/min, aux relief 180 bar. Forces N to kN. Travel 2/4 km/h. Slew rate 9.3 rpm (merged brochure cell). Reach at ground level 3944 mm. Dump height 2391 mm from Dimensions table; the Working range table instead shows 2483 mm (conflict, Dimensions value used). Cab: TOPS/ROPS/FOPS canopy standard (page text); optional heated cab (not AC)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E19",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE20G"
+  ],
+  "weight_kg": 1905,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-SBC1",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10.1,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump",
+   "pump_flow_lpm": "44 @ 2200 rpm",
+   "pump_flow_total_lpm": 44,
+   "system_pressure_bar": 230,
+   "aux_flow_lpm": 30
+  },
+  "performance": {
+   "bucket_dig_force_kn": 18.33,
+   "arm_dig_force_kn": 12.63,
+   "swing_speed_rpm": 9.7,
+   "travel_speed_kmh": 4.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2364,
+   "max_reach_mm": 4062,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 21.2,
+   "hydraulic_tank_l": 14.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/1-2t-mini-excavators/e19 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768832022/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E16-R2-E17z-R2-E19-R2-E20z-R2.pdf",
+  "notes": "R2-Series, conventional tail swing. Operating weight with cab and bucket (ISO 6016) 1905 kg (canopy version about 83 kg lighter per brochure). Standard 1.1 m arm (long arm optional: dig force 11.51 kN, depth 2544 mm, reach 4237 mm). Power 10.1 kW @ 2200 rpm ISO 14396; net/gross not stated. Pump 44 l/min; system relief 230 bar bare number (unit not displayed). Aux AUX1 30 l/min / AUX2 12 l/min, aux relief 180/179 bar. Forces N to kN. Slew rate 9.7 rpm (merged brochure cell E19/E20z). Reach = ground level (4062 mm). Dump height not stored: web Working range gives 2671 mm but no Dimensions cross-check. Cab: TOPS/ROPS/FOPS canopy standard or optional heated cab (page text)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E19e",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE20GE",
+   "ZE20G"
+  ],
+  "weight_kg": 1907,
+  "engine": {
+   "make": "Schabmueller",
+   "model": "Electric AM (TSA200), Li-Ion battery 51.8 V, 17.28 kWh (3 x 5.76)",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10,
+   "rpm": 2700,
+   "emission_stage": "Zero emission",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Triple gear pump",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": 35,
+   "system_pressure_bar": 231,
+   "aux_flow_lpm": 24.3
+  },
+  "performance": {
+   "bucket_dig_force_kn": 20.835,
+   "arm_dig_force_kn": 10.371,
+   "swing_speed_rpm": 7.9,
+   "travel_speed_kmh": 3.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2385,
+   "max_reach_mm": 4039,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 14.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/1-2t-mini-excavators/e19e ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831982/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E10e-E19e.pdf",
+  "notes": "Battery-electric, conventional tail swing. Operating weight 1907 kg (key spec and brochure 'with bucket'; web Weights table shows 1910 kg with canopy and bucket). Motor max power 10 kW @ 2700 rpm, 35 Nm; net/gross not stated. Total hydraulic capacity 35 l/min; aux AUX1 24.3 l/min (180 bar), AUX2 15 l/min (179 bar). System pressure 231 bar = web 'relief for travel, boom, bucket, dipperstick and offset' circuits. Standard arm; long dipperstick: force 9.279 kN, depth 2565 mm, reach 4214 mm. Forces N to kN. Travel 1.7 low / 3.7 high km/h (web 3.65). Reach at ground level 4039 mm. Dump height with standard arm not published. Hydraulic system total 19 l. Four-post canopy with ROPS (ISO 3471), TOPS (ISO 12117), FOPS (ISO 3449)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E20z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE20G"
+  ],
+  "weight_kg": 1980,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV70-SBC1",
+   "displacement_l": 0.854,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 10.1,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump",
+   "pump_flow_lpm": "44 @ 2200 rpm",
+   "pump_flow_total_lpm": 44,
+   "system_pressure_bar": 230,
+   "aux_flow_lpm": 30
+  },
+  "performance": {
+   "bucket_dig_force_kn": 18.33,
+   "arm_dig_force_kn": 12.63,
+   "swing_speed_rpm": 9.7,
+   "travel_speed_kmh": 4.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2364,
+   "max_reach_mm": 4112,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 21.2,
+   "hydraulic_tank_l": 14.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/1-2t-mini-excavators/e20z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768832022/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E16-R2-E17z-R2-E19-R2-E20z-R2.pdf",
+  "notes": "R2-Series, zero tail swing. Operating weight with cab and bucket (ISO 6016) 1980 kg. Standard arm (long arm optional: 11.51 kN, depth 2544 mm, reach 4287 mm). Power 10.1 kW @ 2200 rpm ISO 14396; net/gross not stated. Pump 44 l/min (web also lists a 11.3 gear pump capacity). System relief 230 bar bare number (unit not displayed). Aux AUX1 30 / AUX2 12 l/min. Forces N to kN. Slew 9.7 rpm (merged brochure cell). Reach at ground level 4112 mm. Dump height not stored (web Working range 2671 mm, unverified). Cab: TOPS/ROPS/FOPS canopy or optional heated cab (page text)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E26",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE26GU",
+   "ZE27GU"
+  ],
+  "weight_kg": 2608,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76-PBC",
+   "displacement_l": 1.116,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.9,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Dual outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "2x33.75 (piston) + 20 + 6.75 (gear)",
+   "pump_flow_total_lpm": 94.25,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 53.75
+  },
+  "performance": {
+   "bucket_dig_force_kn": 23.72,
+   "arm_dig_force_kn": 15.69,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2568,
+   "max_reach_mm": 4413,
+   "max_dump_height_mm": 2845,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 34.4,
+   "hydraulic_tank_l": 10.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/2-3t-mini-excavators/e26 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831943/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E27z-E27-E26.pdf",
+  "notes": "Operating weight with cab and bucket (ISO 6016) 2608 kg (canopy 118 kg lighter). Rubber tracks, standard arm. Power 14.9 kW @ 2400 rpm per ISO 14396 (net/gross not stated), 66.3 Nm. Total pump 94.25 l/min = 2x33.75 piston + 20 + 6.75 gear (brochure). Aux AUX1 53.75 l/min at 180 bar, AUX2 20 l/min at 179 bar; system pressure not published (web 'System Relief 67.5' is clearly the piston pump flow, ignored). Forces N to kN. Slew 9.3 rpm (single brochure value). Travel speed CONFLICT: web 3.0/5.0 km/h vs brochure 2.5/4.3 km/h, so null. Reach at ground level 4413 mm; dump height 2845 mm from Dimensions table (matches brochure; Working range table shows 2936 mm). Cab: Four-post canopy (ROPS ISO 3471, TOPS ISO 12117, FOPS ISO 3449) or optional closed cab (cab weight +118 kg)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E27",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE26GU",
+   "ZE27GU"
+  ],
+  "weight_kg": 2683,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1305-E4B-BCZ-1A",
+   "displacement_l": 1.261,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Dual outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "2x33.75 (piston) + 20 + 6.75 (gear)",
+   "pump_flow_total_lpm": 94.25,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 53.75
+  },
+  "performance": {
+   "bucket_dig_force_kn": 26.52,
+   "arm_dig_force_kn": 16.03,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": 5.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2847,
+   "max_reach_mm": 4604,
+   "max_dump_height_mm": 3243,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 34.4,
+   "hydraulic_tank_l": 10.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/2-3t-mini-excavators/e27 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831943/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E27z-E27-E26.pdf",
+  "notes": "Conventional tail swing. Operating weight with cab and bucket (ISO 6016) 2683 kg. Engine power CONFLICT (web 17.1 kW vs brochure 18.3 kW, both ISO 14396 @ 2400 rpm), so power null; torque web 78.5 Nm vs brochure 81.3 Nm. Total pump 94.25 l/min (2x33.75 piston + 20 + 6.75 gear). Aux AUX1 53.75 l/min / 180 bar, AUX2 20 l/min / 179 bar; system pressure not published. Forces N to kN. Slew 9.3 rpm (single brochure value). Travel 3.0 low / 5.1 high km/h (web and brochure agree on 5.1). Reach at ground level 4604 mm; dump height 3243 mm (Dimensions table = brochure; Working range shows 3305 mm). Cab: Four-post canopy (ROPS ISO 3471, TOPS ISO 12117, FOPS ISO 3449) or optional closed cab (cab weight +118 kg)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E27z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE26GU",
+   "ZE27GU"
+  ],
+  "weight_kg": 2705,
+  "engine": {
+   "make": "Yanmar",
+   "model": "3TNV76-PBC",
+   "displacement_l": 1.116,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 14.9,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Dual outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "2x33.75 (piston) + 20 + 6.75 (gear)",
+   "pump_flow_total_lpm": 94.25,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 53.75
+  },
+  "performance": {
+   "bucket_dig_force_kn": 23.72,
+   "arm_dig_force_kn": 16.2,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 2547,
+   "max_reach_mm": 4518,
+   "max_dump_height_mm": 3043,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 34.4,
+   "hydraulic_tank_l": 10.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/2-3t-mini-excavators/e27z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831943/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E27z-E27-E26.pdf",
+  "notes": "Zero tail swing. Operating weight with cab and bucket (ISO 6016) 2705 kg. Standard arm; long arm optional (13.47 kN, depth 2847 mm, reach 4814 mm). Power 14.9 kW @ 2400 rpm ISO 14396 (net/gross not stated), 66.3 Nm. Total pump 94.25 l/min. Aux AUX1 53.75 l/min / 180 bar. System pressure not published. Forces N to kN. Slew 9.3 rpm (single brochure value). Travel speed conflict between web (2.9/5.0) and brochure (3/5.1), so null. Reach at ground level 4518 mm; dump height 3043 mm (Dimensions = brochure). Cab: Four-post canopy (ROPS ISO 3471, TOPS ISO 12117, FOPS ISO 3449) or optional closed cab (cab weight +118 kg)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E34",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE35GU",
+   "ZE36GU"
+  ],
+  "weight_kg": 3476,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1703-M-D1-E4B-BC-2",
+   "displacement_l": 1.642,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2200,
+   "emission_stage": "Interim Tier 4 (iT4), as stated on the web spec table",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump with gear pumps",
+   "pump_flow_lpm": "92.4",
+   "pump_flow_total_lpm": 92.4,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 63.9
+  },
+  "performance": {
+   "bucket_dig_force_kn": 33.43,
+   "arm_dig_force_kn": 20.79,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3117,
+   "max_reach_mm": 4980,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 52,
+   "hydraulic_tank_l": 8.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/3-4t-mini-excavators/e34",
+  "notes": "Web page only (no brochure linked). Conventional tail swing. Operating weight with cab and bucket 3476 kg (ISO 6016). Engine power 18.2 kW is 'maximum power at rated speed (ISO 14396)' @ 2200 rpm (net/gross not stated), 97.4 Nm; the page states emission compliance 'Interim Tier 4 (iT4)' rather than Stage V. Pump 92.4 l/min; aux AUX1 63.9 l/min / AUX2 20.3 l/min at 206 bar (bare number on web). Port relief 270 bar (boom rod end, bucket, dipperstick, blade) and 290 bar (boom base): system pressure not stored. Forces N to kN (bucket 33430, arm 20790; long arm 18010). Travel 2.6 low / 4.7 high km/h. Reach at ground level. Dump height not stored: Working range 3437 mm vs Dimensions 3340 mm (conflict). Hydraulic reservoir 8.3 l as shown, hydraulic system 39.7 l. Cab: Four-post canopy (ROPS ISO 3471, TOPS ISO 12117, FOPS ISO 3449) or optional closed cab."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E35z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE35GU",
+   "ZE36GU"
+  ],
+  "weight_kg": 3499,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1703-M-D1-E4B-BC-2",
+   "displacement_l": 1.642,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2200,
+   "emission_stage": "Interim Tier 4 (iT4), as stated on the web spec table",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement, load sensing torque pump with gear pumps",
+   "pump_flow_lpm": "92.4",
+   "pump_flow_total_lpm": 92.4,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 63.9
+  },
+  "performance": {
+   "bucket_dig_force_kn": 33.43,
+   "arm_dig_force_kn": 20.79,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 4.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3117,
+   "max_reach_mm": 5230,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 52,
+   "hydraulic_tank_l": 8.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/3-4t-mini-excavators/e35z",
+  "notes": "Web page only (no brochure linked). Zero tail swing. Operating weight CONFLICT inside the page: 3499 kg (key specs) vs 3480 kg (Weights table), so weight left null. Engine power 18.2 kW is 'maximum power at rated speed (ISO 14396)' @ 2200 rpm (net/gross not stated), 97.4 Nm; the page states emission compliance 'Interim Tier 4 (iT4)' rather than Stage V. Pump 92.4 l/min; aux AUX1 63.9 l/min / AUX2 20.3 l/min at 206 bar (bare number on web). Port relief 270 bar (boom rod end, bucket, dipperstick, blade) and 290 bar (boom base): system pressure not stored. Forces N to kN (bucket 33430, arm 20790; long arm 18010). Travel 2.6 low / 4.7 high km/h. Reach at ground level. Dump height not stored: Working range 3437 mm vs Dimensions 3340 mm (conflict). Hydraulic reservoir 8.3 l as shown, hydraulic system 39.7 l. Cab: Four-post canopy (ROPS ISO 3471, TOPS ISO 12117, FOPS ISO 3449) or optional closed cab. | weight_kg set to 3499 kg (web key specs (no brochure)) so the portal can match by weight; the sources still disagree, see the conflict above."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E50z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE55GU"
+  ],
+  "weight_kg": 4975,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "1.8 L Bobcat engine",
+   "displacement_l": 1.794,
+   "cylinders": 3,
+   "power_kw_net": 31.3,
+   "power_kw_gross": null,
+   "power_kw_rated": 31.3,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "99 (piston pump)",
+   "pump_flow_total_lpm": 99,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": 37.744,
+   "arm_dig_force_kn": 22.171,
+   "swing_speed_rpm": 8.7,
+   "travel_speed_kmh": 5.5,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3553,
+   "max_reach_mm": 5922,
+   "max_dump_height_mm": 4015,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 72,
+   "hydraulic_tank_l": 15.1
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/4-6t-mini-excavators/e50z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831919/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E50z-E55z-E60.pdf",
+  "notes": "Zero tail swing. Operating weight 4975 kg (web Weights table and brochure; the key-spec row shows 4900 kg). Net power 31.3 kW (ISO 9249) @ 2200 rpm, 155-156 Nm; the web also lists the same 31.3 kW as ISO 14396. Piston pump 99 l/min; system relief 250 bar for implement circuits, boom port relief 290 bar (brochure). Aux flow CONFLICT: AUX1 75.7 l/min (web) vs 78.2 l/min (brochure), AUX2 45.4 vs 46.6 l/min, so aux flow null. Forces N to kN. Slew 8.7 rpm; travel 2.8 low / 5.5 high km/h. Reach at ground level 5922 mm (6056 mm max reach). Dump height 4015 mm. Rubber tracks (steel optional), standard arm. Cab: Four-post canopy (ROPS, TOPS ISO 12117) or optional closed cab; HVAC cab adds 19 kg per brochure."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E55z",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE55GU"
+  ],
+  "weight_kg": 5346,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "1.8 L Bobcat engine",
+   "displacement_l": 1.79,
+   "cylinders": 3,
+   "power_kw_net": 36.4,
+   "power_kw_gross": null,
+   "power_kw_rated": 36.4,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "138.6 (piston pump)",
+   "pump_flow_total_lpm": 138.6,
+   "system_pressure_bar": 250,
+   "aux_flow_lpm": 80.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": 44.297,
+   "arm_dig_force_kn": 30.993,
+   "swing_speed_rpm": 9.3,
+   "travel_speed_kmh": 4.6,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3434,
+   "max_reach_mm": 5843,
+   "max_dump_height_mm": 4008,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 72,
+   "hydraulic_tank_l": 15.1
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/4-6t-mini-excavators/e55z ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831919/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E50z-E55z-E60.pdf",
+  "notes": "Zero tail swing. The web page exposes only the key-spec block (weight 5271 kg, depth 3434 mm, 36.4 kW, 30993 N); the brochure gives operating weight 5346 kg, so weight is left null because of the conflict. All other figures from the E50z/E55z/E60 brochure (Oct 2021 edition, Stage V): net power 36.4 kW (ISO 9249), 180 Nm; rated engine speed not published for E55z (rpm null). Piston pump 138.6 l/min, implement relief 250 bar, AUX1 80.5 / AUX2 47.4 l/min. Forces N to kN (long arm 26.301 kN). Slew 9.3 rpm; travel 2.9 low / 4.6 high km/h. Reach at ground level 5843 mm, dump height 4008 mm. Cab: not itemised for E55z on the page (null); family text: Four-post canopy (ROPS, TOPS ISO 12117) or optional closed cab; HVAC cab adds 19 kg per brochure. | weight_kg set to 5346 kg (brochure) so the portal can match by weight; the sources still disagree, see the conflict above."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E57W",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE60G"
+  ],
+  "weight_kg": 6312,
+  "engine": {
+   "make": "Bobcat",
+   "model": "2.4 L, Stage V, turbocharged",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": 42.5,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2400,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Split engine-driven axial piston pump and two engine-driven gear pumps",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": 52.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": 41.188,
+   "arm_dig_force_kn": 27.459,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3495,
+   "max_reach_mm": 5888,
+   "max_dump_height_mm": 4324,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 118,
+   "hydraulic_tank_l": 95
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/4-6t-mini-excavators/e57w",
+  "notes": "Wheeled mini excavator, web page only (no brochure). Operating weight 6312 kg with ROPS cab, single tyres 12-16.5-12PR, standard bucket (SAE J732), no operator. Net power 42.5 kW (ISO 9249); 2400 rpm is the 'maximum governed speed'; torque 202 Nm net. Pump capacity listed as 180.3 (no unit) with piston pump 60 and gear pump 21.4 (no units): flows not stored; system pressure not stored (aux circuits 226 bar, travel circuits 235 bar). Aux flow 52.5 (unit not displayed, read as l/min). Forces N to kN (long arm 24.517 kN, depth 3795 mm). Travel speed shown as 30 high / 10 low without unit (km/h presumably): not stored. Gradeability 35 (unit not displayed): not stored. Reach at ground level 5888 mm (6108 mm max reach); dump height 4324 mm from Dimensions. Hydraulic system 148 l. Cab: four-post cabin to ISO 3471 (ROPS) and ISO 12117 (TOPS)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E60",
+  "category": "mini_excavator",
+  "equivalent_to": [
+   "ZE55GU",
+   "ZE60G"
+  ],
+  "weight_kg": 5589,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4 L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": 41,
+   "power_kw_gross": null,
+   "power_kw_rated": 41,
+   "rpm": 2200,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Single outlet variable displacement piston pump with gear pumps",
+   "pump_flow_lpm": "138.5 (piston pump)",
+   "pump_flow_total_lpm": 138.5,
+   "system_pressure_bar": 270,
+   "aux_flow_lpm": 85.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": 47.841,
+   "arm_dig_force_kn": 33.472,
+   "swing_speed_rpm": 8.9,
+   "travel_speed_kmh": 4.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 3537,
+   "max_reach_mm": 5822,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 72,
+   "hydraulic_tank_l": 15.1
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/4-6t-mini-excavators/e60 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768831919/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E50z-E55z-E60.pdf",
+  "notes": "Conventional tail swing. Operating weight CONFLICT: web key spec 6130 kg, web Weights table 5664 kg, brochure 5589 kg, so weight null. Net power 41 kW (ISO 9249; same 41 kW also given as ISO 14396) @ 2200 rpm, 190-191 Nm. Piston pump 138.5 l/min; implement relief 270 bar, boom port relief 310 bar. Aux AUX1 85.7 / AUX2 45.4 l/min (web and brochure agree). Forces N to kN (long arm 28.405 kN). Slew 8.9 rpm; travel 2.9 low / 4.9 high km/h. Reach at ground level 5822 mm. Dump height not stored: web Dimensions 4076 mm vs Working range and brochure 4126 mm. Cab: Four-post canopy (ROPS, TOPS ISO 12117) or optional closed cab; HVAC cab adds 19 kg per brochure. | weight_kg set to 5589 kg (brochure) so the portal can match by weight; the sources still disagree, see the conflict above."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "E88",
+  "category": "excavator",
+  "equivalent_to": [
+   "ZE75G"
+  ],
+  "weight_kg": 8919,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat D24)",
+   "model": "2.4 L, Stage V, turbocharged",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": 48.5,
+   "power_kw_gross": null,
+   "power_kw_rated": 48.5,
+   "rpm": 2100,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, variable displacement piston pump with pressure-compensating, load-sensing and torque-limiter control",
+   "pump_flow_lpm": "149",
+   "pump_flow_total_lpm": 149,
+   "system_pressure_bar": 295,
+   "aux_flow_lpm": 95
+  },
+  "performance": {
+   "bucket_dig_force_kn": 55.582,
+   "arm_dig_force_kn": 39.073,
+   "swing_speed_rpm": 9,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": 4519,
+   "max_reach_mm": 7087,
+   "max_dump_height_mm": 4537,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": null
+  },
+  "capacities": {
+   "fuel_l": 116,
+   "hydraulic_tank_l": 21.4
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": true
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/mini-excavators/6-10t-mini-excavators/e88 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1768832005/bobcat-assets/emea-approved/products/excavators/brochures/eu/20250923-Bobcat-EU-EN-MEX-Brochure-E88.pdf",
+  "notes": "Largest excavator Bobcat lists in Europe (zero tail swing 'ZTS'; 8.9 t so category 'excavator'). Operating weight 8919 kg = ROPS HVAC cab, rubber tracks, counterweight, standard 600 mm bucket (SAE J732) per brochure and key specs (web Weights table shows 8994 kg). Net power 48.5 kW (ISO 9249; same 48.5 kW also quoted as ISO 14396) @ 2100 rpm, 248 Nm. Pump 149 l/min; implement relief 295 bar, aux relief 210 bar. Aux AUX1 95 l/min (web=brochure); AUX2 CONFLICT web 103 vs brochure 62 l/min (not stored). Forces N to kN (long arm 35.315 kN). Slew 9 rpm. Travel speed CONFLICT: high range 4.2 km/h (web) vs 4.4 km/h (brochure), low 2.5: not stored. Standard arm: depth 4519 mm, reach at ground level 7087 mm (7225 mm max reach), dump height 4537 mm. Also an articulated-boom variant (E88 AB) in the brochure with different forces (39.848/37.924 kN). Cab: TOPS/ROPS/FOPS cab, HVAC standard (auto HVAC optional)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S450",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V"
+  ],
+  "weight_kg": 2436,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine DM02-MFL02",
+   "displacement_l": 2.393,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 36.5,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "63.2 (standard flow)",
+   "pump_flow_total_lpm": 63.2,
+   "system_pressure_bar": 224,
+   "aux_flow_lpm": 63.2
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2157,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 654,
+   "tipping_load_kg": 1308
+  },
+  "capacities": {
+   "fuel_l": 53.8,
+   "hydraulic_tank_l": 5.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s450 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 2436 kg. Power 36.5 kW @ 2600 rpm per ISO 14396 (net/gross not stated); torque 184.5 Nm (web) vs 182.2 Nm (brochure). Breakout/push forces CONFLICT: web in kg 1386 lift / 1777 tilt / 2048 push vs brochure 1416 / 1807 / 1866 daN, so breakout left null. Travel speed CONFLICT (web 7.6 km/h, optional 9.2; brochure 11.4), left null. Dump height with standard bucket 2157 mm. Hydraulic reservoir 5.3 l, hydraulic/hydrostatic system 21 l. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (654/1308). Aux flow stored = standard-flow pump capacity (63.2 l/min); high-flow option not available (brochure shows '-'). System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S510",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V"
+  ],
+  "weight_kg": 2816,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 41,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "64.7 (standard flow)",
+   "pump_flow_total_lpm": 64.7,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 64.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2205,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 851,
+   "tipping_load_kg": 1703
+  },
+  "capacities": {
+   "fuel_l": 93.7,
+   "hydraulic_tank_l": 7.57
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s510 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 2816 kg. Power 41 kW @ 2600 rpm ISO 14396 (net/gross not stated). Forces: web (bare numbers, unit not displayed) 1948 lift / 2050 tilt / 2505 push vs brochure 1978 / 2080 / 2377 daN, so breakout left null. Travel speed conflict (web 12.2 km/h, optional 18.2; brochure 11.8/17.3), left null. Dump height 2205 mm. Hydraulic reservoir 7.57 l. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (851/1703). Aux flow stored = standard-flow pump capacity (64.7 l/min); high-flow option 101.1 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S530",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V"
+  ],
+  "weight_kg": 2952,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 41,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "64.7 (standard flow)",
+   "pump_flow_total_lpm": 64.7,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 64.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2319,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 911,
+   "tipping_load_kg": 1823
+  },
+  "capacities": {
+   "fuel_l": 93.7,
+   "hydraulic_tank_l": 7.57
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s530 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 2952 kg. Power 41 kW @ 2600 rpm ISO 14396 (net/gross not stated). Forces: web 2092 lift / 2177 tilt / 2503 push (unit not displayed) vs brochure 1662 / 2122 daN, so breakout left null. Travel speed 12.2 km/h on the web (optional 18.2) not confirmed by the brochure: null. Dump height 2319 mm. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (911/1823). Aux flow stored = standard-flow pump capacity (64.7 l/min); high-flow option 101.1 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S550",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V"
+  ],
+  "weight_kg": 2995,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50.7,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "64.7 (standard flow)",
+   "pump_flow_total_lpm": 64.7,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 64.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2205,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 926,
+   "tipping_load_kg": 1852
+  },
+  "capacities": {
+   "fuel_l": 93.7,
+   "hydraulic_tank_l": 7.57
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s550 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 2995 kg. Power 50.7 kW @ 2600 rpm ISO 14396 per key specs/brochure (the web detail table says 51.0 kW; net/gross not stated). Web performance block (2156 tilt / 1902 lift / 2521 push, bare numbers) is not consistent with the brochure (2080 tilt / 1978 lift / 2377 push daN): breakout null. Pump flows follow the S510-S590 group in the brochure. Travel speed not published on the page. Dump height 2205 mm. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (926/1852). Aux flow stored = standard-flow pump capacity (64.7 l/min); high-flow option 101.1 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S590",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V"
+  ],
+  "weight_kg": 3127,
+  "engine": {
+   "make": "Bobcat",
+   "model": "2.4 l, Stage V",
+   "displacement_l": null,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50.7,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "64.7 (standard flow)",
+   "pump_flow_total_lpm": 64.7,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 64.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2205,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 979,
+   "tipping_load_kg": 1958
+  },
+  "capacities": {
+   "fuel_l": 93.7,
+   "hydraulic_tank_l": 7.57
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s590 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 3127 kg, tipping 1958 kg, ROC 979 kg (key specs and brochure; the web Performance/Weights blocks show 1788/894/2841 kg and conflict, ignored). Power 50.7 kW @ 2600 rpm per brochure group value (ISO 14396; net/gross not stated). Engine displacement and rated speed left null because the web engine block (2600 cc, 2700 rpm, 218 Nm) conflicts with the brochure (Bobcat 2.4 l). Web forces (1850 tilt / 1926 lift kg, 2765 push) not confirmed: breakout null. Travel speed web 12.6 km/h (optional 18.9) not confirmed by the brochure: null. Dump height 2205 mm. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (979/1958). Aux flow stored = standard-flow pump capacity (64.7 l/min); high-flow option 101.1 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S630",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V",
+   "ZS120V"
+  ],
+  "weight_kg": 3553,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.3,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "87.1 (standard flow)",
+   "pump_flow_total_lpm": 87.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 87.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 11.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2410,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 29.13,
+   "rated_operating_capacity_kg": 1012,
+   "tipping_load_kg": 2023
+  },
+  "capacities": {
+   "fuel_l": 90.5,
+   "hydraulic_tank_l": 10.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s630 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 3553 kg. Power 55.3 kW @ 2600 rpm ISO 14396 (net/gross not stated), 283.9 Nm. Tilt breakout force 2913 daN (brochure; the web shows the same number labelled kg) = 29.13 kN, stored as breakout_force_kn; web lift breakout 2905 and push 2514 (brochure 2514 daN = 25.14 kN). Travel speed 11.4 km/h standard (web and brochure agree), 19.1 km/h optional high. Dump height 2410 mm. Hydraulic/hydrostatic system 41.6 l. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (1012/2023). Aux flow stored = standard-flow pump capacity (87.1 l/min); high-flow option 115.5 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S650",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS120V"
+  ],
+  "weight_kg": 3778,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.3,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "87.1 (standard flow)",
+   "pump_flow_total_lpm": 87.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 87.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 9.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2489,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 29.99,
+   "rated_operating_capacity_kg": 1227,
+   "tipping_load_kg": 2455
+  },
+  "capacities": {
+   "fuel_l": 90.5,
+   "hydraulic_tank_l": 10.2
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s650 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344609/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-EN-SSL-Brochure-S450-S510-S530-S550-S590-S630-S650.pdf",
+  "notes": "Operating weight 3778 kg. Power 55.3 kW @ 2600 rpm ISO 14396 (net/gross not stated), 283.9 Nm. Tilt breakout force 2999 daN (brochure; web shows 2999 kg) = 29.99 kN stored; web lift breakout 2638, push 3072 daN (30.72 kN). Travel 9.9 km/h standard (web = brochure), 18.4 km/h optional high. Dump height 2489 mm. Hydraulic/hydrostatic system 45 l. ROC is the ISO 14397-1 rated operating capacity at 50% of tipping load (1227/2455). Aux flow stored = standard-flow pump capacity (87.1 l/min); high-flow option 115.5 l/min. System relief at quick couplers range stored at its lower bound; MPa converted to bar (x10). Wheeled skid-steer, radial/vertical lift path per model, standard tyres. Bucket capacity not published on the page. DPF regeneration/management controls are listed in the instrument list (aftertreatment composition not published). Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) cab; HVAC (deluxe pressurised cab) is an option, so air conditioning not stored as standard."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S70",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS030R"
+  ],
+  "weight_kg": 1312,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1005-E4B-BC-3",
+   "displacement_l": 1.001,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 17.2,
+   "rpm": 3000,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "37.1",
+   "pump_flow_total_lpm": 37.1,
+   "system_pressure_bar": 138,
+   "aux_flow_lpm": 37.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1934,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 9.02,
+   "rated_operating_capacity_kg": 362,
+   "tipping_load_kg": 724
+  },
+  "capacities": {
+   "fuel_l": 24.6,
+   "hydraulic_tank_l": 5.0
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s70",
+  "notes": "Web page only (no brochure linked). Operating weight 1312 kg. Power 17.2 kW @ 3000 rpm per ISO 14396 (net/gross not stated), 62.8 Nm @ 2200 rpm. ROC 362 kg = 50% of tipping load 724 kg (ISO 14397-1). Forces on the page are in kg(f): tilt breakout 919.89 kg converted to 9.02 kN (stored); lift breakout 830.05 kg = 8.14 kN; push 1104.05 kg = 10.83 kN. 'Pump capacity 37.10' and 'System relief at quick couplers 13.79' are bare numbers (read as l/min and MPa = 138 bar). Aux flow stored = pump capacity (standard). Max travel speed 10.1 km/h. Fuel 24.61 l; hydraulic reservoir 5.02 l (hydraulic/hydrostatic system 15.14 l). Dump height with standard bucket 1934 mm. Four-wheel drive. Cab: ROPS (SAE J1040 / ISO 3471) only; no FOPS stated on the page. Bucket capacity not published."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S100",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS030R"
+  ],
+  "weight_kg": 1860,
+  "engine": {
+   "make": "Kubota",
+   "model": "V1505-E4B-BCZ-1",
+   "displacement_l": 1.498,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2300,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "36.46",
+   "pump_flow_total_lpm": 36.46,
+   "system_pressure_bar": 207,
+   "aux_flow_lpm": 36.46
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 8.2,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2084,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 457,
+   "tipping_load_kg": 914
+  },
+  "capacities": {
+   "fuel_l": 45,
+   "hydraulic_tank_l": 13
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s100",
+  "notes": "Web page only (no brochure linked). Operating weight 1860 kg. Tipping load 914 kg in the Performance block vs 915 kg in the key specs (914 stored); ROC 457 kg = 50% of tipping load. Power 18.2 kW @ 2300 rpm per ISO 14396 (net/gross not stated), 92.6 Nm @ 1700 rpm. Forces shown as bare numbers (lift breakout 826, tilt breakout 867, push 1275, unit not displayed): not stored. Pump 36.46 l/min, system relief at quick couplers 20.7 MPa = 207 bar. Max travel speed 8.2 km/h (13.4 km/h high-speed option). Fuel 45 l; hydraulic reservoir shown as 13 (unit not displayed, read as l), hydraulic/hydrostatic system 22 l. Dump height 2084 mm. Cab: ROPS (ISO 3471) and FOPS level I (ISO 3449). Bucket capacity not published."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S66",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V",
+   "ZS120V"
+  ],
+  "weight_kg": 3271,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "D24 BSH SV 74 HP DM02-MFL01 (Bobcat 2.4 l)",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 54.5,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "66.5 (standard flow)",
+   "pump_flow_total_lpm": 66.5,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 66.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2396,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1184,
+   "tipping_load_kg": 2359
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": 18.9
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s66 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344643/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-IT-SSL-Brochure-S66-S76-S86.pdf",
+  "notes": "R-Series (Italian-language brochure B4501706-IT 12-24; no English version retrievable). Operating weight 3271 kg, tipping 2359 kg, ROC 1184 kg (50% of tipping; key specs and brochure agree; the web Performance/Weights blocks show 3262/2268/1134 kg, which match the later S66-2). Power 54.5 kW @ 2600 rpm ISO 14396 (key specs and brochure; web detail table 55.2 kW), net/gross not stated. Pump 66.5 l/min standard, 101.8 l/min high flow; relief 23.8-24.5 MPa (stored 238 bar, lower bound). Breakout/push forces CONFLICT between web (2033/2290 kg, 2773 push) and brochure (2200/2440 daN, 2758 push): left null. Travel speed high option conflict (17.7 web vs 17.3 brochure), standard 11.8 km/h low range; left null. Fuel tank conflict (web 107.1 l vs brochure 93.7 l): null. Dump height 2396 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S66-2",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS090V",
+   "ZS120V"
+  ],
+  "weight_kg": 3262,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "Bobcat 2.4 l, Stage V",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.2,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "66.5 (standard flow)",
+   "pump_flow_total_lpm": 66.5,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 66.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 11.8,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2396,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 22.46,
+   "rated_operating_capacity_kg": 1134,
+   "tipping_load_kg": 2268
+  },
+  "capacities": {
+   "fuel_l": 107,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s66-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961538/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/Bobcat-EU-EN-SSL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution (brochure B4503710-EN 08-26; the web page exposes only key specs/instrumentation). Operating weight 3262 kg, tipping 2268 kg, ROC 1134 kg (50%). Power 55.2 kW @ 2600 rpm ISO 14396 (net/gross not stated), 280 Nm. Pump 66.5 l/min standard / 101.8 high flow; relief 23.8-24.5 MPa (238 bar lower bound). Brochure forces: breakout (bucket) 2290 kg(f) = 22.46 kN (stored), boom 2033 kg(f) = 19.94 kN, push 2773 daN = 27.73 kN. Travel 11.8 low / 17.7 high km/h (stored: low range). Fuel 107 l. Dump height 2396 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S76",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS120V"
+  ],
+  "weight_kg": 3744,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "D24 BSH SV 74 HP DM02-MFL01 (Bobcat 2.4 l)",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "88.1 (standard flow)",
+   "pump_flow_total_lpm": 88.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 88.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2609,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1361,
+   "tipping_load_kg": 2722
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": 18.9
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s76 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344643/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-IT-SSL-Brochure-S66-S76-S86.pdf",
+  "notes": "R-Series. Operating weight 3744 kg, tipping 2722 kg, ROC 1361 kg (50%). Power CONFLICT: 55.2 kW @ 2600 rpm ISO 14396 on the web (key specs and detail table) vs 54.5 kW in the brochure (merged S66/S76 cell), so power null; torque 281.4 Nm web vs 283.9 Nm brochure. Pump 88.1 l/min standard / 114.7 high flow / 159 Super Flow; relief 23.8-24.5 MPa (238 bar lower bound). Web forces in kg (lift 3157, tilt 2604, push 3183) differ from brochure daN values (2608/2654): breakout left null. Max travel speed 10.9 km/h (19.0 km/h high option). Fuel 120 l; hydraulic reservoir 18.9 l. Dump height 2609 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S76-2",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS120V"
+  ],
+  "weight_kg": 3744,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "Bobcat 2.4 l, Stage V",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.2,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "88.1 (standard flow)",
+   "pump_flow_total_lpm": 88.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 88.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2609,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1361,
+   "tipping_load_kg": 2722
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s76-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961538/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/Bobcat-EU-EN-SSL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution (brochure B4503710-EN 08-26; web page shows only key specs: tipping 2722 kg, ROC 1361 kg, operating weight 3744 kg). Power 55.2 kW @ 2600 rpm ISO 14396 (merged S66-2/S76-2 brochure cell; net/gross not stated), 280 Nm. Pump 88.1 l/min standard / 114.7 high flow / 159 Super Flow; relief 23.8-24.5 MPa (238 bar lower bound). Travel 10.9 low / 19.0 high km/h. Breakout force not published (brochure shows '-' for S76-2); push force 3183 daN (31.83 kN). Fuel 120 l. Dump height 2609 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S86",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS120V"
+  ],
+  "weight_kg": 4497,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "D34 BSH SV 105 HP DM03-MFL03",
+   "displacement_l": 3.409,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "89.3 (standard flow)",
+   "pump_flow_total_lpm": 89.3,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 89.3
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2586,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1587,
+   "tipping_load_kg": 3175
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": 23.7
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s86 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766344643/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/20250923-Bobcat-EU-IT-SSL-Brochure-S66-S76-S86.pdf",
+  "notes": "R-Series. Operating weight 4497 kg, tipping 3175 kg, ROC 1587 kg (50%). Power CONFLICT: 78.5 kW (key spec), 78.3 kW (web detail), 78.7 kW (brochure) ISO 14396, so power null; torque 409 Nm @ 1600 rpm (web and brochure). Pump 89.3 l/min standard / 138.5 high flow (brochure); relief 23.8-24.5 MPa (238 bar lower bound). Web forces in kg (lift 3351, tilt 3438, push 3823) are not confirmed by the brochure: breakout null. Travel speeds in the brochure are inconsistent: null. Fuel 119.6 l (web) / 120 l (brochure), 120 stored. Dump height 2586 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "S86-2",
+  "category": "skid_steer",
+  "equivalent_to": [
+   "ZS120V"
+  ],
+  "weight_kg": 4497,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "D34 BSH SV (Bobcat 3.4 l)",
+   "displacement_l": 3.409,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "89.3 (standard flow)",
+   "pump_flow_total_lpm": 89.3,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 89.3
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 11.1,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2980,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1587,
+   "tipping_load_kg": 3175
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/skid-steer-loaders/s86-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961538/bobcat-assets/emea-approved/products/loaders/skid-steer-loaders/brochures/eu/Bobcat-EU-EN-SSL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution (brochure B4503710-EN 08-26; web page shows only key specs: tipping 3175 kg, ROC 1587 kg, 4497 kg, 85.8 kW). Power CONFLICT: web key spec 85.8 kW vs brochure 82 kW (ISO 14396), so power null; torque 426 Nm. Pump 89.3 l/min standard / 138.5 high flow; relief 23.8-24.5 MPa (238 bar lower bound). Travel 11.1 low / 19.8 high km/h. Breakout force not published ('-'); push 3823 daN (38.23 kN). Fuel 120 l. Dump height 2980 mm, hinge pin height 3657 mm. Cab: page lists FOPS kit and deluxe/HVAC cab as options; standard ROPS/FOPS not itemised in the spec text, so rops_fops left null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T450",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT090V"
+  ],
+  "weight_kg": 2961,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine DM02-MFL04",
+   "displacement_l": 2.393,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 41.0,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "63.2 (standard flow)",
+   "pump_flow_total_lpm": 63.2,
+   "system_pressure_bar": 224,
+   "aux_flow_lpm": 63.2
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.0,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2129,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 17.81,
+   "rated_operating_capacity_kg": 717,
+   "tipping_load_kg": 2049
+  },
+  "capacities": {
+   "fuel_l": 64.9,
+   "hydraulic_tank_l": 5.3
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t450 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346225/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-CTL-Brochure-T450-T590.pdf",
+  "notes": "Operating weight 2961 kg. Power 41.0 kW @ 2600 rpm ISO 14396 per key specs/brochure (the web detail table shows 55.0 kW, unreconciled; net/gross not stated). Pump 63.2 l/min (web) vs 63.0 l/min (brochure); relief 22.4-23.1 MPa (224 bar lower bound); no high-flow option. Tilt breakout 1781 daN = 17.81 kN (brochure daN; web shows the same number labelled kg), lift breakout 1426 daN = 14.26 kN, push 2388 daN = 23.88 kN. Travel 10.0 km/h standard, 14.4 km/h high range option. Fuel 64.9 l; hydraulic reservoir 5.3 l, system 21 l. Dump height 2129 mm (brochure; web 2128.5). 300 mm rubber tracks. Ground pressure conflict (web 34 kPa vs brochure 40 kPa) not stored. ROC is the ISO 14397-1 rated operating capacity at 35% of tipping load (tracked loader). Relief range stored at its lower bound (MPa x10 = bar). Aux flow stored = standard-flow pump capacity; high-flow option noted. Rubber-track compact track loader, vertical lift path where stated. Bucket capacity not published on the page. Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) enclosed cab; HVAC is an option so air conditioning not stored."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T590",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT090V",
+   "ZT120V"
+  ],
+  "weight_kg": 3664,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine DM02-MFL03",
+   "displacement_l": 2.392,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50.8,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "64.7 (standard flow)",
+   "pump_flow_total_lpm": 64.7,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 64.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.4,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2319,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 971,
+   "tipping_load_kg": 2773
+  },
+  "capacities": {
+   "fuel_l": 138.2,
+   "hydraulic_tank_l": 7.57
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t590 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346225/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-CTL-Brochure-T450-T590.pdf",
+  "notes": "Operating weight 3664 kg. Power 50.8 kW @ 2600 rpm ISO 14396 (key specs and brochure; the web detail table shows 68.0 kW, unreconciled; net/gross not stated), 252.3 Nm brochure. Pump 64.7 l/min standard / 101.1 l/min high-flow option; relief 23.8-24.5 MPa (238 bar lower bound). Breakout forces CONFLICT: web lift 2179 / tilt 2269 kg vs brochure lift 2269 / tilt 2179 daN (values swapped), so breakout null; push 3573 daN. Travel 10.4 km/h standard, 16 km/h high range. Fuel 138.2 l; hydraulic reservoir 7.57 l, system 36 l. 320 mm rubber tracks. Dump height 2319 mm. ROC is the ISO 14397-1 rated operating capacity at 35% of tipping load (tracked loader). Relief range stored at its lower bound (MPa x10 = bar). Aux flow stored = standard-flow pump capacity; high-flow option noted. Rubber-track compact track loader, vertical lift path where stated. Bucket capacity not published on the page. Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) enclosed cab; HVAC is an option so air conditioning not stored."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T650",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT090V",
+   "ZT120V"
+  ],
+  "weight_kg": 4190,
+  "engine": {
+   "make": "Bobcat",
+   "model": "Stage V engine (no AdBlue)",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55,
+   "rpm": null,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": null,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 14,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1192,
+   "tipping_load_kg": 3405
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t650",
+  "notes": "New model; the web page publishes only key specs (tipping 3405 kg, 55 kW / 74 hp, operating weight 4190 kg, ROC 1192 kg = 35% of tipping) and marketing text: High Flow option 115.5 l/min, 2-speed travel 'up to 14 km/h' (stored as max travel speed from text), vertical lift path, pressurised cab, Stage V engine without AdBlue. 'Rated power' is the page's 55 kW without standard stated. No full spec table, no brochure found: everything else null."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T66",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT090V",
+   "ZT120V"
+  ],
+  "weight_kg": 4296,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "D24 BSH SV 74 HP DM02-MFL01 (Bobcat 2.4 l)",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "66.5 (standard flow)",
+   "pump_flow_total_lpm": 66.5,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 66.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2396,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": null,
+   "tipping_load_kg": 3175
+  },
+  "capacities": {
+   "fuel_l": 107.1,
+   "hydraulic_tank_l": 18.9
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t66 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346252/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-CTL-Brochure-T66-T76-T86.pdf",
+  "notes": "Operating weight 4296 kg (key specs and brochure; the web Weights block shows 4000 kg which matches the later T66-2). Tipping 3175 kg; ROC CONFLICT in the page/brochure family (1110 web vs 1115 brochure), so ROC null. Power CONFLICT: 55.2 kW (web key and detail) vs 54.5 kW (brochure, merged T66/T76 cell), so power null. Pump 66.5 l/min standard / 101.8 high flow; relief 23.8-24.5 MPa. Travel speed conflict (web 11.6 vs brochure 10.4 km/h standard; 16.4 high agree): null. Forces: web (kg) lift 2035 / tilt 2122 / push 3401 vs brochure daN values that cannot be assigned unambiguously: breakout null. Fuel 107.1 l (web = brochure); hydraulic reservoir 18.9 l. Tracks 400 mm (web) / 450 mm (brochure dimension row): conflict. Dump height 2396 mm. (ROC not stored) ROC would be the ISO 14397-1 rated operating capacity at 35% of tipping load (tracked loader). Relief range stored at its lower bound (MPa x10 = bar). Aux flow stored = standard-flow pump capacity; high-flow option noted. Rubber-track compact track loader, vertical lift path where stated. Bucket capacity not published on the page. Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) enclosed cab; HVAC is an option so air conditioning not stored."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T66-2",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT090V",
+   "ZT120V"
+  ],
+  "weight_kg": 4000,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "Bobcat 2.4 l, Stage V",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "66.5 (standard flow)",
+   "pump_flow_total_lpm": 66.5,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 66.5
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 11.6,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2396,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 22.35,
+   "rated_operating_capacity_kg": 1110,
+   "tipping_load_kg": 3175
+  },
+  "capacities": {
+   "fuel_l": 107.1,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t66-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961878/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/Bobcat-EU-EN-CTL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution (brochure B4503710-EN 08-26 plus web key specs: 3175 kg, 55 kW, 4000 kg, ROC 1110 kg = 35% of tipping). Power 55 kW @ 2600 rpm ISO 14396 (merged T66-2/T76-2 cell, net/gross not stated), 280 Nm. Pump 66.5 l/min standard / 101.8 high flow; relief 23.8-24.5 MPa (238 bar lower bound). Brochure forces are in kg(f): bucket breakout 2279 kg = 22.35 kN (stored), boom breakout 2036 kg = 19.96 kN, push 3401 kg = 33.35 kN. Travel 11.6 low / 16.4 high km/h (stored low range). Fuel 107.1 l. Dump height 2396 mm. 450 mm tracks. Rubber-track CTL; bucket capacity not published. Cab: enclosed cab; ROPS/FOPS not itemised in the spec text for this model (null)."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T76",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT120V"
+  ],
+  "weight_kg": 4898,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "D24 BSH SV 74 HP DM02-MFL01 (Bobcat 2.4 l)",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "88.1 (standard flow)",
+   "pump_flow_total_lpm": 88.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 88.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2526,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1417,
+   "tipping_load_kg": 4050
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": 18.9
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t76 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346252/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-CTL-Brochure-T66-T76-T86.pdf",
+  "notes": "Operating weight 4898 kg (key specs and brochure; the web Weights block shows 4565 kg, which matches the T76-2 page). Tipping 4050 kg, ROC 1417 kg (35%). Power CONFLICT (web 55.2 kW vs brochure 54.5 kW merged cell), so null. Pump 88.1 l/min standard / 114.7 high flow / 159 Super Flow; relief 23.8-24.5 MPa (238 bar lower bound). Travel speed labels are inconsistent between web (10.9 std / 14.8) and brochure (14.8 low / 17.2 high): null. Forces: web kg values (lift 3070, tilt 2978, push 3880) not matched by brochure: breakout null. Fuel 120 l; hydraulic reservoir 18.9 l. 450 mm tracks. Dump height: brochure 2526 mm (web 2604.7 mm, conflict; brochure stored). ROC is the ISO 14397-1 rated operating capacity at 35% of tipping load (tracked loader). Relief range stored at its lower bound (MPa x10 = bar). Aux flow stored = standard-flow pump capacity; high-flow option noted. Rubber-track compact track loader, vertical lift path where stated. Bucket capacity not published on the page. Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) enclosed cab; HVAC is an option so air conditioning not stored."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T76-2",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT120V"
+  ],
+  "weight_kg": 5051,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "Bobcat 2.4 l, Stage V",
+   "displacement_l": 2.4,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "88.1 (standard flow)",
+   "pump_flow_total_lpm": 88.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 88.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 10.9,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2605,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 29.2,
+   "rated_operating_capacity_kg": 1417,
+   "tipping_load_kg": 4050
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t76-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961878/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/Bobcat-EU-EN-CTL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution. Operating weight CONFLICT: web key spec 4565 kg vs brochure 5051 kg, so null. Tipping 4050 kg, ROC 1417 kg (35%). Power 55 kW @ 2600 rpm ISO 14396 (merged cell, net/gross not stated), 280 Nm. Pump 88.1 l/min standard / 114.7 high flow / 159 Super Flow; relief 23.8-24.5 MPa (238 bar lower bound). Brochure forces in kg(f): bucket breakout 2978 kg = 29.20 kN (stored), boom 3070 kg = 30.11 kN, push 3880 kg = 38.05 kN. Travel 10.9 low / 14.8 high km/h. Fuel 120 l. Dump height 2605 mm. Cab: enclosed cab; ROPS/FOPS not itemised in the spec text for this model (null). | weight_kg set to 5051 kg (brochure) so the portal can match by weight; the sources still disagree, see the conflict above."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T86",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT120V"
+  ],
+  "weight_kg": 5643,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "D34 BSH SV 105 HP DM03-MFL03",
+   "displacement_l": 3.409,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": null,
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": null
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2586,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 1780,
+   "tipping_load_kg": 5087
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": 23.7
+  },
+  "cab": {
+   "rops_fops": true,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t86 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346252/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-CTL-Brochure-T66-T76-T86.pdf",
+  "notes": "Operating weight 5643 kg (all sources agree). Tipping 5087 kg, ROC 1780 kg (35%). Power CONFLICT: 78.5 kW (key), 78.3 kW (web detail), 78.7 kW (brochure) ISO 14396, so null; torque 409 Nm. Standard-flow pump conflict: 89.3 l/min (web) vs 87.1 l/min (brochure) so pump flow and aux flow null; high flow 138.5 l/min (brochure). Relief 23.8-24.5 MPa (238 bar lower bound). Travel speed conflict (web 8.9 vs brochure 8.7 km/h): null. Forces: web kg values (lift 3248, tilt 3375, push 4797) not matched by brochure: null. Fuel 120 l (web 119.6); hydraulic reservoir 23.7 l. 450 mm tracks. Dump height 2586 mm. ROC is the ISO 14397-1 rated operating capacity at 35% of tipping load (tracked loader). Relief range stored at its lower bound (MPa x10 = bar). Aux flow stored = standard-flow pump capacity; high-flow option noted. Rubber-track compact track loader, vertical lift path where stated. Bucket capacity not published on the page. Cab: ROPS (SAE J1040 / ISO 3471) and FOPS level I (SAE J1043 / ISO 3449) enclosed cab; HVAC is an option so air conditioning not stored."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "T86-2",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZT120V"
+  ],
+  "weight_kg": 5643,
+  "engine": {
+   "make": "HD Hyundai Infracore (Bobcat)",
+   "model": "D34 BSHV (Bobcat 3.4 l)",
+   "displacement_l": 3.409,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 85.8,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "87.1 (standard flow)",
+   "pump_flow_total_lpm": 87.1,
+   "system_pressure_bar": 238,
+   "aux_flow_lpm": 87.1
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 8.7,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2980,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 41.91,
+   "rated_operating_capacity_kg": 1780,
+   "tipping_load_kg": 5087
+  },
+  "capacities": {
+   "fuel_l": 120,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/t86-2 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1793961878/bobcat-assets/emea-approved/products/loaders/compact-track-loaders/brochures/eu/Bobcat-EU-EN-CTL-R-Series-Evolution-Brochure.pdf",
+  "notes": "R-Series Evolution. Operating weight CONFLICT: web key spec 5481 kg vs brochure 5643 kg, so null. Tipping 5087 kg, ROC 1780 kg (35%). Power 85.8 kW @ 2600 rpm ISO 14396 (web key = brochure; net/gross not stated), 426 Nm. Pump 87.1 l/min standard / 138.5 high flow; relief 23.8-24.5 MPa (238 bar lower bound). Brochure forces in kg(f): bucket breakout 4274 kg = 41.91 kN (stored), boom 3559 kg = 34.90 kN, push 4659 kg = 45.69 kN. Travel 8.7 low / 17.2 high km/h. Fuel 120 l. Dump height 2980 mm. Cab: enclosed cab; ROPS/FOPS not itemised in the spec text for this model (null). | weight_kg set to 5643 kg (brochure) so the portal can match by weight; the sources still disagree, see the conflict above."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "MT100",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZS030R"
+  ],
+  "weight_kg": 1538,
+  "engine": {
+   "make": "Kubota",
+   "model": "D902-E4B-BC-1",
+   "displacement_l": 0.9,
+   "cylinders": 3,
+   "power_kw_net": 17.5,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 3600,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "45.4",
+   "pump_flow_total_lpm": 45.4,
+   "system_pressure_bar": 200,
+   "aux_flow_lpm": 45.4
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1488,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": null,
+   "rated_operating_capacity_kg": 460,
+   "tipping_load_kg": 1314
+  },
+  "capacities": {
+   "fuel_l": 26.5,
+   "hydraulic_tank_l": 9.5
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/mt100 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1769879750/bobcat-assets/emea-approved/products/mini-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-MTL-Brochure.pdf",
+  "notes": "Mini track loader, stand-on/walk-behind class (category compact_track_loader). Operating weight 1538 kg (web and brochure), shipping 1381 kg. Tipping load: 1314 kg (web detail and brochure, ISO 14397-2) vs 1290 kg (web key spec) vs 'up to 1387 kg' (brochure text); 1314 stored. ROC 460 kg (35% of 1314; with front counterweight). Power 17.5 kW @ 3600 rpm per ISO 9249 (net power standard) = power_kw_net; torque 54.2 Nm @ 2600 rpm. Emission stage not stated. Pump 45.4 l/min (aux flow = implement pump capacity); relief 20 MPa = 200 bar. Boom breakout CONFLICT: web 11562 (no unit) vs brochure 1510 kg: null. Travel 6.6 forward / 4.7 reverse on web without unit: not stored. Fuel 26.5 l; hydraulic reservoir 9.5 l, system 20.1 l. Dump height 1488.2 mm (brochure). Rubber tracks 180 mm. Pilot drive controls, vertical lift. Cab/ROPS not stated. Bucket capacity not published."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "MT120",
+  "category": "compact_track_loader",
+  "equivalent_to": [
+   "ZS030R"
+  ],
+  "weight_kg": 1687,
+  "engine": {
+   "make": "Daedong",
+   "model": "3L123-BC4A",
+   "displacement_l": 1.23,
+   "cylinders": 3,
+   "power_kw_net": 18.3,
+   "power_kw_gross": null,
+   "power_kw_rated": null,
+   "rpm": 3600,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven, gear type",
+   "pump_flow_lpm": "44.7",
+   "pump_flow_total_lpm": 44.7,
+   "system_pressure_bar": 203,
+   "aux_flow_lpm": 44.7
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1681,
+   "bucket_capacity_m3": null,
+   "breakout_force_kn": 13.2,
+   "rated_operating_capacity_kg": 544,
+   "tipping_load_kg": 1573
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-track-loaders/mt120 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1769879750/bobcat-assets/emea-approved/products/mini-track-loaders/brochures/eu/20250923-Bobcat-EU-EN-MTL-Brochure.pdf",
+  "notes": "Mini track loader (category compact_track_loader). Operating weight 1687 kg (brochure 1687 kg; web key 1687.4 kg), shipping 1535 kg. Tipping 1573 kg (ISO 14397-2). ROC 544 kg (1200 lb) with front counterweight. Power 18.3 kW @ 3600 rpm per ISO 9249 (net) = power_kw_net; torque 70 Nm @ 1800 rpm. Emission stage not stated. Pump 44.7 l/min; system relief 20.3-21.7 MPa (203 bar lower bound). Boom breakout force 1345.8 kg(f) from brochure = 13.20 kN (stored as breakout_force_kn). Dump height 1681.4 mm. Web page shows only key specs; the rest from brochure B4503650-EN (02-26). Fuel/hydraulic capacities, travel speed, cab not published in the brochure table. Bucket capacity not published."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L85",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5091,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine DM02-MFL05",
+   "displacement_l": 2.393,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50.7,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Section gear pump 2 (optionally 3)",
+   "pump_flow_lpm": "75.4 (standard flow)",
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 205,
+   "aux_flow_lpm": 75.4
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2508,
+   "bucket_capacity_m3": 0.8,
+   "breakout_force_kn": 48.82,
+   "rated_operating_capacity_kg": 1576,
+   "tipping_load_kg": 3151
+  },
+  "capacities": {
+   "fuel_l": 78.8,
+   "hydraulic_tank_l": 27.2
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-wheel-loaders/l85",
+  "notes": "Compact articulated wheel loader (previous L85 specification page; the current 2026 update is the separate entry 'L85 (2026 Update)'). Operating weight 5091 kg with Quick-Tach, light counterweight (5166 kg with Bob-Tach). Tipping load 3151 kg articulated at 40 deg (straight 3605 kg light CW / 3801 kg heavy CW). ROC 1576 kg = 50% of articulated tipping load (QT, light CW; 1478 kg with Bob-Tach, 1802 kg straight BT). Breakout stored = tilt breakout (QT) 4978 kg(f) = 48.82 kN (kgf converted; Bob-Tach tilt 4122 kg, lift 3770 / 3698 kg, push 4190 kg). Power 50.7 kW @ 2600 rpm ISO 14396 (net/gross not stated), 253.3 Nm. Implement pump 75.4 l/min (standard) / 103.5 l/min high-flow, relief 20.5 MPa = 205 bar (bare number, MPa from the brochure family); charge pump 35.88 l/min; total pump flow not stated. Standard 0.8 m3 bucket (range 0.6-1.2 m3). Max dump height 2507.5 mm. Max travel speed shown as 27.2 km/h on the page, which does not match the 20/30/40 km/h speed packages of the brochure: not stored. Fuel 78.8 l; hydraulic reservoir 27.2 l, system 59 l. Cab: heater standard, air conditioning optional; ROPS/FOPS not itemised in the extracted text."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L85 (2026 Update)",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 4796,
+  "engine": {
+   "make": "Bobcat",
+   "model": "2.4 l Bobcat Engine",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 50.7,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "75.4 (standard flow)",
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 205,
+   "aux_flow_lpm": 75.4
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": 0.8,
+   "breakout_force_kn": 44.99,
+   "rated_operating_capacity_kg": 1571,
+   "tipping_load_kg": 3142
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-wheel-loaders/l85-update ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1789397714/bobcat-assets/emea-approved/products/loaders/compact-wheel-loaders/brochures/l100/EN_L85-L100_Brochure_B4502385_09-2026.pdf",
+  "notes": "2026 update of the L85 (brochure B4502385-EN 09-26; web page shows only key specs: tipping 3142 kg, 50.7 kW, 4796 kg, lift height 3.3 m, 0.8 m3). Operating weight 4796 kg standard (ISO 6016). Power 50.7 kW (68 hp) @ 2600 rpm ISO 14396 (net/gross not stated), 2.4 l Bobcat engine Stage V. Tipping/ROC are the lower bounds of brochure ranges (tipping straight 3142-3715 kg with Quick-Tach, ROC 1571-1857 kg; articulated 40 deg 2543-3007 kg; the row labels are lost in the PDF text so the mapping follows the key-spec value 3142 kg and ROC = 50% of it); ranges depend on bucket/counterweight. Auxiliary flow 75.4 l/min standard, 103.5 l/min high-flow; system relief 20.5 / 23.5 MPa (stored 205 bar, probably standard flow). Breakout stored = lift breakout force 4588 kg(f) = 44.99 kN (kgf converted; only lift breakout is published); lift capacity ISO 14397-2 2446 kg. Standard travel speed 20 km/h (30/40 km/h options). Standard bucket 0.8 m3 (range 0.8-1.2 m3). Heater standard, air conditioning optional. Dump height, fuel and tank volumes not extractable."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L95",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5316,
+  "engine": {
+   "make": "Doosan Infracore (Bobcat)",
+   "model": "2.4L Bobcat engine DM02-MFL11",
+   "displacement_l": 2.393,
+   "cylinders": 4,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.2,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Section gear pump 2 (optionally 3)",
+   "pump_flow_lpm": "75.4 (standard flow)",
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 205,
+   "aux_flow_lpm": 75.4
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2533,
+   "bucket_capacity_m3": 0.8,
+   "breakout_force_kn": 48.82,
+   "rated_operating_capacity_kg": 1670,
+   "tipping_load_kg": 3339
+  },
+  "capacities": {
+   "fuel_l": 78.8,
+   "hydraulic_tank_l": 27.2
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-wheel-loaders/l95",
+  "notes": "Compact articulated wheel loader (L95 page; no L95 column in the current brochure, which now covers L85/L100). Operating weight 5316 kg with Quick-Tach (5440 kg with Bob-Tach). Tipping load 3339 kg articulated at 40 deg (straight 3964 kg QT). ROC 1670 kg = 50% of articulated tipping (QT, light CW). Breakout stored = tilt breakout (QT) 4978 kg(f) = 48.82 kN (kgf converted; identical to the L85 page value; BT tilt 4122 kg, lift 3770/3698 kg, push 4300 kg). Power 55.2 kW @ 2600 rpm ISO 14396 (net/gross not stated), 281.4 Nm. Pump 75.4 l/min standard / 103.5 l/min high-flow, relief 20.5 MPa = 205 bar (bare number). Standard 0.8 m3 bucket (range 0.6-1.5 m3). Dump height 2532.5 mm. Max travel speed shown as 39.1 km/h (speed package not specified): not stored. Fuel 78.8 l; hydraulic reservoir 27.2 l, system 61 l. ROPS/FOPS and air conditioning not itemised in extracted text."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L100",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 5258,
+  "engine": {
+   "make": "Bobcat",
+   "model": "2.4 l Bobcat Engine",
+   "displacement_l": null,
+   "cylinders": null,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 55.2,
+   "rpm": 2600,
+   "emission_stage": "EU Stage V",
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": null,
+   "pump_flow_lpm": "75.4 (standard flow)",
+   "pump_flow_total_lpm": null,
+   "system_pressure_bar": 205,
+   "aux_flow_lpm": 75.4
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": 20,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": null,
+   "bucket_capacity_m3": 1.0,
+   "breakout_force_kn": 54.44,
+   "rated_operating_capacity_kg": 1876,
+   "tipping_load_kg": 3752
+  },
+  "capacities": {
+   "fuel_l": null,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/compact-wheel-loaders/l100 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1789397714/bobcat-assets/emea-approved/products/loaders/compact-wheel-loaders/brochures/l100/EN_L85-L100_Brochure_B4502385_09-2026.pdf",
+  "notes": "New model (brochure B4502385-EN 09-26; web page shows only key specs: tipping 3752 kg, 55.2 kW, 5258 kg, lift height 3.3 m, 1 m3). Operating weight 5258 kg standard (ISO 6016). Power 55.2 kW (75 hp) @ 2600 rpm ISO 14396 (net/gross not stated), 2.4 l Bobcat engine Stage V. Tipping/ROC are the lower bounds of brochure ranges (tipping straight 3752-4054 kg Quick-Tach, ROC 1876-2027 kg; articulated 40 deg 3052-3297 kg; same row-label caveat as the L85 update). Auxiliary flow 75.4 l/min standard / 103.5 l/min high-flow; relief 20.5 / 23.5 MPa (205 bar stored). Breakout stored = lift breakout 5551 kg(f) = 54.44 kN (kgf converted); lift capacity ISO 14397-2 2828 kg. Standard travel speed 20 km/h (30/40 km/h options). Standard bucket 1.0 m3 (range 0.8-1.5 m3). Heater standard, air conditioning optional. Dump height, fuel and tank volumes not extractable."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L23",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 1719,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1305-E4B-BC-1",
+   "displacement_l": 1.3,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2600,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven gear type",
+   "pump_flow_lpm": "45.8",
+   "pump_flow_total_lpm": 45.8,
+   "system_pressure_bar": 200,
+   "aux_flow_lpm": 45.8
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 1655,
+   "bucket_capacity_m3": 0.23,
+   "breakout_force_kn": 10.27,
+   "rated_operating_capacity_kg": 525,
+   "tipping_load_kg": 1051
+  },
+  "capacities": {
+   "fuel_l": 36.2,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/small-articulated-loaders/l23 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346496/bobcat-assets/emea-approved/products/loaders/small-articulated-loaders/brochures/eu/20250923-Bobcat-EU-EN-SAL-Brochure.pdf",
+  "notes": "Small articulated loader (category wheel_loader), four-wheel drive, Kubota D1305 diesel. Source brochure B4501954-EN (05-23). Operating weight 1719 kg. Tipping load = articulated, bucket (1051 kg); Straight tipping 1265 kg, forks 872/724 kg; straight ROC 633 kg. ROC 525 kg = articulated, bucket, 50% of tipping load. Power 18.2 kW @ 2600 rpm ISO 14396 (net/gross not stated), 81.3 Nm @ 1700 rpm, 1.3 l, 3 cyl; emission stage not stated in the brochure. Implement pump 45.8 l/min (stored as aux flow), system relief 20 MPa = 200 bar (one value for both models). Boom breakout force 1047 kg(f) converted to 10.27 kN. Max dump height 1654.8 mm. Bucket capacity 0.23 m3 (web key specs). Fuel 36.2 l; hydraulic and hydrostatic system 18.5 l (tank volume not separately stated). Travel speed not published. Cab enclosure with heater is an option (open or enclosed); ROPS/FOPS and air conditioning not stated."
+ },
+ {
+  "brand": "Bobcat",
+  "model": "L28",
+  "category": "wheel_loader",
+  "equivalent_to": [],
+  "weight_kg": 1903,
+  "engine": {
+   "make": "Kubota",
+   "model": "D1305-E4B-BC-1",
+   "displacement_l": 1.3,
+   "cylinders": 3,
+   "power_kw_net": null,
+   "power_kw_gross": null,
+   "power_kw_rated": 18.2,
+   "rpm": 2600,
+   "emission_stage": null,
+   "egr": null,
+   "aftertreatment": null
+  },
+  "hydraulics": {
+   "pump_type": "Engine driven gear type",
+   "pump_flow_lpm": "45.8",
+   "pump_flow_total_lpm": 45.8,
+   "system_pressure_bar": 200,
+   "aux_flow_lpm": 45.8
+  },
+  "performance": {
+   "bucket_dig_force_kn": null,
+   "arm_dig_force_kn": null,
+   "swing_speed_rpm": null,
+   "travel_speed_kmh": null,
+   "gradeability_pct": null,
+   "max_dig_depth_mm": null,
+   "max_reach_mm": null,
+   "max_dump_height_mm": 2136,
+   "bucket_capacity_m3": 0.28,
+   "breakout_force_kn": 11.19,
+   "rated_operating_capacity_kg": 554,
+   "tipping_load_kg": 1109
+  },
+  "capacities": {
+   "fuel_l": 36.2,
+   "hydraulic_tank_l": null
+  },
+  "cab": {
+   "rops_fops": null,
+   "air_conditioning": null
+  },
+  "source": "https://www.bobcat.com/eu/en/equipment/loaders/small-articulated-loaders/l28 ; https://res.cloudinary.com/doosan-bobcat/image/upload/v1766346496/bobcat-assets/emea-approved/products/loaders/small-articulated-loaders/brochures/eu/20250923-Bobcat-EU-EN-SAL-Brochure.pdf",
+  "notes": "Small articulated loader (category wheel_loader), four-wheel drive, Kubota D1305 diesel. Source brochure B4501954-EN (05-23). Operating weight 1903 kg. Tipping load = articulated, bucket (1109 kg); Straight tipping 1392 kg, forks 945/759 kg; straight ROC 696 kg, extended-boom ROC 403 kg straight / 323 kg articulated. ROC 554 kg = articulated, bucket, 50% of tipping load. Power 18.2 kW @ 2600 rpm ISO 14396 (net/gross not stated), 81.3 Nm @ 1700 rpm, 1.3 l, 3 cyl; emission stage not stated in the brochure. Implement pump 45.8 l/min (stored as aux flow), system relief 20 MPa = 200 bar (one value for both models). Boom breakout force 1141 kg(f) converted to 11.19 kN. Max dump height 2136.4 mm. Bucket capacity 0.28 m3 (web key specs). Fuel 36.2 l; hydraulic and hydrostatic system 20.8 l (tank volume not separately stated). Travel speed not published. Cab enclosure with heater is an option (open or enclosed); ROPS/FOPS and air conditioning not stated."
+ }
+]
